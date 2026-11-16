@@ -1,0 +1,155 @@
+{
+  "type": "digest",
+  "brand": [
+    "QUY NHƠN",
+    "24H QUA"
+  ],
+  "output": "anh",
+  "date": "2026-11-16",
+  "session": "trua",
+  "region": "Quy Nhơn",
+  "title": "Điểm tin trưa 16/11: Vì sao 2 cụm công nghiệp giữa phố Quy Nhơn chậm di dời; Cảnh báo sạt lở QL1D",
+  "cover": {
+    "title": "TRƯA 16/11: 2 CỤM CÔNG NGHIỆP GIỮA QUY NHƠN",
+    "subtitle": "Trưa Thứ Hai, 16/11/2026",
+    "teaser": "Cảnh báo đá treo QL1D, cúc Tết 500 triệu ở Quy Nhơn, hoàn tiền điện nước đo sai."
+  },
+  "items": [
+    {
+      "category": "khu-vuc",
+      "label": "DI DỜI 2 CCN PHỐ QN",
+      "text": "Lộ trình di dời **CCN Nhơn Bình (46 ha)** và **Quang Trung (9,44 ha)** về **CCN Bùi Thị Xuân** (gần **900 tỷ đồng**) để giảm ô nhiễm đô thị còn **46/69 doanh nghiệp** chưa đăng ký, hạn chót **1/10/2027**.",
+      "source": "https://thanhnien.vn/tai-sao-2-cum-cong-nghiep-giua-pho-quy-nhon-cham-di-doi-185261115230533222.htm",
+      "source_name": "Báo Thanh Niên",
+      "published": "2026-11-16T06:40:00+07:00",
+      "image": "input:trua1611_01.jpg",
+      "image_credit": "Báo Thanh Niên"
+    },
+    {
+      "category": "khu-vuc",
+      "label": "CẢNH BÁO ĐÁ LỞ QL1D",
+      "text": "Dọc **Quốc lộ 1D** cửa ngõ phía Nam (**P. Quy Nhơn Nam**) xuất hiện nhiều vết sạt hàm ếch, đá treo lơ lửng; tỉnh chỉ đạo Sở Xây dựng và phường kiểm tra, rà soát lấn chiếm, khắc phục triệt để.",
+      "source": "https://baomoi.com/nguy-co-sat-lo-tren-quoc-lo-cua-ngo-phia-nam-quy-nhon-c56518806.epi",
+      "source_name": "Báo SGGP",
+      "published": "2026-11-15T19:12:12+07:00",
+      "image": "input:trua1611_02.jpg",
+      "image_credit": "Báo SGGP"
+    },
+    {
+      "category": "tinh",
+      "label": "PHÂN LUỒNG CAO TỐC",
+      "text": "Xe khách tông đuôi xe tải làm lật xe tại **Km1188+130 cao tốc Hoài Nhơn – Quy Nhơn** (**xã Hòa Hội**, không ai bị thương); lực lượng chức năng kịp thời điều tiết phương tiện rẽ ra nút giao **QL19B**.",
+      "source": "https://baomoi.com/kip-thoi-phat-hien-tai-nan-bao-dam-an-toan-cao-toc-hoai-nhon-quy-nhon-c56518743.epi",
+      "source_name": "Báo Công Luận",
+      "published": "2026-11-15T19:06:00+07:00",
+      "image": "input:trua1611_03.jpg",
+      "image_credit": "Cục Đường bộ"
+    },
+    {
+      "category": "tinh",
+      "label": "ĐẤU THẦU KĐT 8.090 TỶ",
+      "text": "Tỉnh mời **đấu thầu quốc tế** dự án **Khu đô thị Diên Hồng** rộng **51,5 ha** (vốn hơn **8.090 tỷ đồng**) và đầu tư **640 tỷ đồng** mở trục đường kết nối **KCN Trà Đa** đến **Pleiku và Biển Hồ**.",
+      "source": "https://baodauthau.vn/gia-lai-dau-thau-quoc-te-chon-nha-dau-tu-du-an-khu-do-thi-dien-hong-hon-8090-ty-dong-post212817.html",
+      "source_name": "Báo Đấu Thầu",
+      "published": "2026-11-16T07:00:00+07:00",
+      "image": "input:trua1611_04.jpg",
+      "image_credit": "Báo Đấu Thầu"
+    },
+    {
+      "category": "khu-vuc",
+      "label": "CHONG ĐÈN CÚC TẾT QN",
+      "text": "Nhà vườn tại KĐT **An Phú Thịnh (P. Quy Nhơn)** chi **500 triệu đồng** trồng hơn **12.000 chậu cúc Tết**, thuê **10–12 nhân công** tỉa cành và chong đèn xuyên đêm từ **18h đến 4h sáng** canh hoa nở.",
+      "source": "https://thanhnien.vn/chi-nua-ti-dong-trong-12000-cay-cuc-tet-chu-vuon-o-quy-nhon-lo-dieu-gi-18526111516574964.htm",
+      "source_name": "Báo Thanh Niên",
+      "published": "2026-11-16T06:00:00+07:00",
+      "image": "input:trua1611_05.jpg",
+      "image_credit": "Báo Thanh Niên"
+    },
+    {
+      "category": "khu-vuc",
+      "label": "ĐÓN KHÁCH HÀN ĐẾN QN",
+      "text": "Tập đoàn **FLC** làm việc với hãng hàng không **Korean Air (Hàn Quốc)**, đề xuất mở các **chuyến bay charter (thuê chuyến)** đưa du khách quốc tế bay thẳng đến nghỉ dưỡng, chơi golf tại **Quy Nhơn**.",
+      "source": "https://cafef.vn/tap-doan-flc-lam-viec-voi-hang-hang-khong-lon-cua-han-quoc-de-xuat-dua-khach-den-vung-dat-co-bo-bien-dep-bac-nhat-mien-trung-noi-so-huu-quan-the-nghi-duong-va-san-golf-quy-mo-lon-18826111507253837.chn",
+      "source_name": "CafeF",
+      "published": "2026-11-15T13:14:50+07:00",
+      "image": "input:trua1611_06.jpg",
+      "image_credit": "CafeF"
+    },
+    {
+      "category": "tinh",
+      "label": "CỨU BÉ SINH NON 0,5KG",
+      "text": "Nhờ hồi sức sơ sinh chuyên sâu, **Bệnh viện Sản – Nhi tỉnh Gia Lai** đã cứu sống, nuôi dưỡng khỏe mạnh nhiều trẻ sinh non cực nhẹ cân, gồm bé gái chào đời ở tuần thai **27** chỉ nặng **0,5 kg**.",
+      "source": "https://baogialai.com.vn/no-luc-cham-soc-dieu-tri-tre-sinh-non-post605052.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T05:30:17+07:00",
+      "image": "input:trua1611_07.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "TẶNG 3 TRẠM NƯỚC SẠCH",
+      "text": "**Hội Bảo trợ bệnh nhân nghèo tỉnh Gia Lai** cùng nhà tài trợ bàn giao **3 công trình nước sạch** và **200 suất quà** (hơn **300 triệu đồng**) giúp hộ nghèo, bệnh nhân phong tại **xã Chư Pưh và Ia Ko**.",
+      "source": "https://baogialai.com.vn/trao-tang-cong-trinh-nuoc-sinh-hoat-va-qua-cho-nguoi-dan-2-xa-chu-puh-ia-ko-post605023.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T07:06:37+07:00",
+      "image": "input:trua1611_08.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "VOVINAM GIÀNH HCĐ",
+      "text": "Võ sĩ **Nguyễn Xuân Tuấn Long** xuất sắc giành **1 HCĐ Vovinam** hạng cân **45–50 kg nam**, nâng tổng thành tích đoàn thể thao **Gia Lai** tại Đại hội Thể thao toàn quốc lên **3 HCV, 1 HCB, 8 HCĐ**.",
+      "source": "https://baogialai.com.vn/vovinam-gia-lai-gianh-1-huy-chuong-dong-o-dai-hoi-the-thao-toan-quoc-post605070.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T08:56:51+07:00",
+      "image": "input:trua1611_09.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "600 HỌC SINH THI STEM",
+      "text": "Gần **600 học sinh khối 10 Trường THPT Pleiku** trực tiếp chế tạo **“giác kế đa năng”** đo chiều cao công trình thực tế trong khuôn viên trường và hào hứng tranh tài lập trình tại **7 trạm STEM**.",
+      "source": "https://baogialai.com.vn/gan-600-hoc-sinh-truong-thpt-pleiku-trai-nghiem-thuc-hanh-stem-post604999.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-15T12:49:06+07:00",
+      "image": "input:trua1611_10.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "ĐO SAI PHẢI HOÀN TIỀN",
+      "text": "Theo **Luật Đo lường sửa đổi** có hiệu lực từ **1/3/2027**, nếu đồng hồ **điện, nước, xăng dầu** hoặc phần mềm đo đếm bị lỗi gây thu tiền lố, đơn vị thu phải chủ động rà soát và **hoàn trả tiền** cho dân.",
+      "source": "https://baogialai.com.vn/quoc-hoi-vua-thong-qua-quy-dinh-moi-ho-gia-dinh-dung-dien-nuoc-can-biet-gi-post605020.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-15T14:43:42+07:00",
+      "image": "input:trua1611_11.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "GIÁ CÀ PHÊ, VÀNG 16/11",
+      "text": "Sáng **16/11**, giá **cà phê** giảm tuần thứ **6 liên tiếp** về đáy **2,7 năm** (**82.300–83.000 đồng/kg**), **hồ tiêu Gia Lai** đạt **134.500 đồng/kg**; vàng miếng **SJC** giữ mức **137,5 triệu/lượng**.",
+      "source": "https://baogialai.com.vn/gia-nong-san-hom-nay-16-11-ca-phe-giam-tuan-thu-6-lien-tiep-ho-tieu-cao-nhat-136000-dongkg-post605063.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T08:00:00+07:00",
+      "image": "input:trua1611_12.jpg",
+      "image_credit": "Báo Gia Lai"
+    }
+  ],
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "outro_sub": "Bạn quan tâm tin nào nhất trưa nay? Bình luận chia sẻ góc nhìn văn minh nhé!",
+  "pin_comment": "📌 Bà con bấm LƯU bài để nắm quy định mới về hoàn tiền khi đồng hồ điện, nước đo sai (từ 1/3/2027) và bảng giá cà phê, tiêu, vàng sáng 16/11 nhé! Bà con ở Quy Nhơn Đông, Quy Nhơn Nam có mong chờ hoàn tất lộ trình di dời 2 cụm công nghiệp Nhơn Bình & Quang Trung để đường sá, môi trường khang trang hơn không?",
+  "caption": {
+    "tiktok": "Điểm tin trưa 16/11: Vì sao 2 cụm công nghiệp Nhơn Bình & Quang Trung giữa phố Quy Nhơn chậm di dời về CCN Bùi Thị Xuân?; Cảnh báo nhiều điểm nguy cơ sạt lở trên Quốc lộ 1D cửa ngõ Nam Quy Nhơn; Kịp thời phân luồng sự cố trên cao tốc Hoài Nhơn – Quy Nhơn; Đấu thầu quốc tế KĐT Diên Hồng hơn 8.090 tỷ đồng; Nhà vườn Quy Nhơn chi 500 triệu chong đèn 12.000 chậu cúc Tết; Quy định mới buộc hoàn tiền nếu đồng hồ điện, nước đo sai... Bà con bấm LƯU bài để tiện tra cứu nhé! Nguồn: Báo Gia Lai, Thanh Niên, SGGP, Báo Đấu Thầu.",
+    "youtube": "Điểm tin trưa 16/11 Quy Nhơn - Gia Lai: Lộ trình di dời 2 cụm công nghiệp Nhơn Bình và Quang Trung (kinh phí gần 900 tỷ đồng), cảnh báo sạt lở Quốc lộ 1D cửa ngõ Nam Quy Nhơn, nhà vườn Quy Nhơn trồng 12.000 chậu cúc Tết, đấu thầu KĐT Diên Hồng 8.090 tỷ đồng, quy định hoàn tiền điện nước đo sai. Nguồn: Báo Gia Lai, Thanh Niên, SGGP.",
+    "facebook": "Điểm tin trưa 16/11 Quy Nhơn - Gia Lai: Lộ trình tháo gỡ vướng mắc bồi thường gần 900 tỷ đồng để di dời 2 cụm công nghiệp Nhơn Bình & Quang Trung về CCN Bùi Thị Xuân trước 1/10/2027; Cảnh báo nguy cơ sạt lở trên Quốc lộ 1D cửa ngõ phía Nam Quy Nhơn; Đấu thầu quốc tế KĐT Diên Hồng hơn 8.090 tỷ đồng & xây trục kết nối KCN Trà Đa 640 tỷ đồng; Nhà vườn Quy Nhơn chong đèn chăm 12.000 chậu cúc Tết; Quy định mới buộc hoàn trả tiền nếu đồng hồ điện, nước đo sai. Nguồn: Báo Gia Lai, Thanh Niên, SGGP, Báo Đấu Thầu."
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ]
+}
