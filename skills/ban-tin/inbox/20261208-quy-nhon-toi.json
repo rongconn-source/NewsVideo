@@ -1,0 +1,148 @@
+{
+  "type": "digest",
+  "brand": [
+    "QUY NHƠN",
+    "24H QUA"
+  ],
+  "output": "anh",
+  "date": "2026-12-08",
+  "session": "toi",
+  "region": "Quy Nhơn",
+  "province": "Gia Lai",
+  "title": "Điểm tin tối 8/12: Lạng lách trước xe đầu kéo bị phạt 12 triệu; 139 nhà dân có kết quả giám định thiệt hại",
+  "tiktok_title": "Tối 8/12: Lạng lách trước xe đầu kéo, bị phạt 12 triệu",
+  "cover": {
+    "title": "TỐI 8/12: LẠNG LÁCH TRƯỚC XE ĐẦU KÉO",
+    "subtitle": "Tối Thứ Ba, 8/12/2026",
+    "teaser": "139 nhà dân thiệt hại ra sao?"
+  },
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "outro_sub": "Nhà bạn có tin? Nhắn kênh, kênh đưa!",
+  "pin_comment": "Ra đường gặp người chạy ẩu thì bà con giữ khoảng cách, đừng đôi co nhé. Chúc cả nhà đi lại an toàn. Bấm LƯU bài để tiện tra cứu ạ.",
+  "caption": {
+    "tiktok": "Điểm tin tối 8/12: lạng lách trước xe đầu kéo trên QL1 bị phạt 12 triệu đồng, 139 nhà dân ở Bình An có kết quả giám định thiệt hại do thi công cao tốc, công an làm rõ vụ tài xế taxi bị đánh ở Pleiku, cháy nhà hàng đang xây. Nguồn: Báo Gia Lai, Báo Mới.",
+    "youtube": "Điểm tin tối 8/12: lạng lách trước xe đầu kéo trên QL1 bị phạt 12 triệu đồng, 139 nhà dân ở Bình An có kết quả giám định thiệt hại do thi công cao tốc, công an làm rõ vụ tài xế taxi bị đánh ở Pleiku, cháy nhà hàng đang xây. Nguồn: Báo Gia Lai, Báo Mới.",
+    "facebook": "Điểm tin tối 8/12: lạng lách trước xe đầu kéo trên QL1 bị phạt 12 triệu đồng, 139 nhà dân ở Bình An có kết quả giám định thiệt hại do thi công cao tốc, công an làm rõ vụ tài xế taxi bị đánh ở Pleiku, cháy nhà hàng đang xây. Nguồn: Báo Gia Lai, Báo Mới. Ra đường gặp người chạy ẩu thì bà con giữ khoảng cách, đừng đôi co nhé. Chúc cả nhà đi lại an toàn. Bấm LƯU bài để tiện tra cứu ạ."
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ],
+  "items": [
+    {
+      "label": "Giao thông • Lạng lách",
+      "category": "khu-vuc",
+      "text": "Lạng lách trước đầu xe đầu kéo trên **QL1** (xã Phù Mỹ Nam), ông **N.V.T. (SN 1979)** bị lập biên bản, mức phạt tổng **12 triệu đồng**, gồm cả lỗi **không có giấy phép lái xe**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-xu-ly-nguoi-dan-ong-chay-xe-may-lang-lach-truoc-xe-dau-keo-tren-quoc-lo-1-post607234.html",
+      "published": "2026-12-08T11:57:26+07:00",
+      "ai_prompt": "Semi trailer truck on a national highway in central Vietnam, seen from behind, no people",
+      "image": "ai:Semi trailer truck on a national highway in central Vietnam, seen from behind, no people"
+    },
+    {
+      "label": "Cao tốc • 139 nhà",
+      "category": "khu-vuc",
+      "text": "Giám định xong **139 nhà** ở thôn Phú Lạc, Kiên Long (**xã Bình An**) bị ảnh hưởng do thi công cao tốc **Quy Nhơn - Pleiku**: tổng tổn thất hơn **632 triệu đồng**, chưa gồm thuế VAT.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/139-nha-dan-bi-ton-that-gan-633-trieu-dong-do-thi-cong-cao-toc-quy-nhon-pleiku-c56702656.epi",
+      "published": "2026-12-08T14:54:00+07:00",
+      "ai_prompt": "Highway construction site with trucks near rural houses in Vietnam, no people"
+    },
+    {
+      "label": "An ninh • Taxi bị đánh",
+      "category": "tinh",
+      "text": "Clip một tài xế taxi bị đánh trên đường Quyết Tiến (**phường Diên Hồng**) gây bức xúc. Công an đã nhận tin báo, xác định vụ việc xảy ra tối **5/12** và đang làm rõ.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/xac-minh-vu-tai-xe-taxi-bi-danh-o-phuong-dien-hong-post607270.html",
+      "published": "2026-12-08T17:13:58+07:00",
+      "ai_prompt": "Taxi car parked on a city street at night, no people",
+      "image": "ai:Taxi car parked on a city street at night, no people"
+    },
+    {
+      "label": "Phạt nguội • Đèn đỏ",
+      "category": "tinh",
+      "text": "Bị người dân quay clip vượt đèn đỏ ở ngã tư tuyến tránh Pleiku (**Ia Hrung**), tài xế **N.V.P.** bị phạt **19 triệu đồng**, trừ **4 điểm** bằng lái.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-tai-xe-bi-phat-19-trieu-dong-tru-4-diem-tren-giay-phep-lai-xe-vi-vuot-den-do-post607251.html",
+      "published": "2026-12-08T14:49:38+07:00",
+      "ai_prompt": "Red traffic light at a rural intersection in the Central Highlands, no people",
+      "image": "ai:Red traffic light at a rural intersection in the Central Highlands, no people"
+    },
+    {
+      "label": "Cháy • Pleiku",
+      "category": "tinh",
+      "text": "Chiều **8/12**, cháy tại một nhà hàng đang xây trên đường D2, bờ kè suối Hội Phú (**phường Pleiku**). Công nhân thoát ra an toàn, đám cháy đã được dập; nguyên nhân đang làm rõ.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/kip-thoi-dap-tat-dam-chay-tai-nha-hang-dang-xay-dung-o-phuong-pleiku-post607267.html",
+      "published": "2026-12-08T15:31:00+07:00",
+      "ai_prompt": "Fire truck with hoses on a city street, light smoke, no people"
+    },
+    {
+      "label": "Mùa vụ • Giữ cà phê",
+      "category": "tinh",
+      "text": "Vào mùa thu hoạch, Công an **xã Ia Pia** cùng nông trường tăng tuần tra vườn, kho và đường chở cà phê để **phòng trộm**. Bà con nhớ cất giữ nông sản cẩn thận.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/ky-ket-quy-che-phoi-hop-giu-an-ninh-mua-thu-hoach-ca-phe-o-ia-pia-post607197.html",
+      "published": "2026-12-08T13:51:06+07:00",
+      "ai_prompt": "Ripe red coffee cherries on branches in a highland farm, no people"
+    },
+    {
+      "label": "Đầu tư • APEC",
+      "category": "khu-vuc",
+      "text": "Chiều **8/12**, Gia Lai họp xúc tiến đầu tư, đặt mục tiêu tăng trưởng GRDP bình quân **10,5%/năm** và huy động **610-650 nghìn tỷ đồng** giai đoạn **2026-2030**.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/loat-co-che-luong-xanh-24-gio-gia-lai-hut-von-ty-usd-vao-cuoi-nam-2026-c56704424.epi",
+      "published": "2026-12-08T17:17:00+07:00",
+      "ai_prompt": "Large conference hall with presentation screen, no people"
+    },
+    {
+      "label": "Di sản • Khách APEC",
+      "category": "khu-vuc",
+      "text": "Sáng **8/12**, đại biểu APEC thăm **Bảo tàng Quang Trung**, **tháp Bánh Ít**, đền thờ Đào Tấn, tiểu chủng viện Làng Sông và xem võ cổ truyền.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/dai-bieu-du-hoi-nghi-isom-apec-2027-kham-pha-di-tich-o-gia-lai-c56704269.epi",
+      "published": "2026-12-08T16:58:00+07:00",
+      "ai_prompt": "Ancient Cham brick towers on a green hill in central Vietnam, no people"
+    },
+    {
+      "label": "Đặc sản • OCOP",
+      "category": "tinh",
+      "text": "**17 doanh nghiệp, đơn vị** bày đặc sản, sản phẩm OCOP tại ISOM APEC; có cà phê, hồ tiêu **OCOP 5 sao** của HTX Nam Yang.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/dac-san-gia-lai-tim-co-hoi-ket-noi-thi-truong-tai-isom-apec-2027-c56704458.epi",
+      "published": "2026-12-08T17:29:00+07:00",
+      "ai_prompt": "Display of coffee packages and local specialty foods on a booth, no people"
+    },
+    {
+      "label": "Tự hào • Quán quân",
+      "category": "khu-vuc",
+      "text": "Sinh viên ĐH Quy Nhơn **Trần Minh Tú Nhi** là Quán quân **Vũ trụ Đồng tiền 2026** trên VTV3, vượt hơn **4.000 thí sinh**, giải thưởng trị giá **1 tỷ đồng**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/vinh-danh-quan-quan-vu-tru-dong-tien-the-moneyverse-2026-post607254.html",
+      "published": "2026-12-08T14:57:32+07:00",
+      "ai_prompt": "Golden trophy on a stage with lights, no people"
+    },
+    {
+      "label": "Y tế • Giúp Campuchia",
+      "category": "tinh",
+      "text": "Bệnh viện Đa khoa Gia Lai đào tạo **5 cán bộ y tế** tỉnh Stung Treng và cử **2 đoàn** sang hỗ trợ Stung Treng, Preah Vihear (Campuchia).",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/benh-vien-da-khoa-gia-lai-dao-tao-ho-tro-chuyen-mon-cho-cac-benh-vien-campuchia-post607242.html",
+      "published": "2026-12-08T13:40:56+07:00",
+      "ai_prompt": "Modern hospital building in Vietnam, no people"
+    },
+    {
+      "label": "Số hóa • Địa chỉ đỏ",
+      "category": "tinh",
+      "text": "Đoàn **xã Chư Sê** gắn **mã QR** tại nghĩa trang liệt sĩ xã, quét bằng điện thoại là xem được tư liệu lịch sử. Nghĩa trang còn **74 mộ** chưa xác định thông tin.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/doan-xa-chu-se-ra-mat-cong-trinh-thanh-nien-so-hoa-dia-chi-do-post607258.html",
+      "published": "2026-12-08T15:39:07+07:00",
+      "ai_prompt": "Quiet war memorial monument with incense in Vietnam, no people"
+    }
+  ]
+}
