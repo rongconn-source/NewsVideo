@@ -1,0 +1,148 @@
+{
+  "type": "digest",
+  "brand": [
+    "QUY NHƠN",
+    "24H QUA"
+  ],
+  "output": "anh",
+  "date": "2026-12-08",
+  "session": "trua",
+  "region": "Quy Nhơn",
+  "province": "Gia Lai",
+  "title": "Điểm tin trưa 8/12: Đại úy công an bị thương khi truy bắt; Gia Lai đề nghị hỗ trợ 320 tỷ đồng sau mưa lũ",
+  "tiktok_title": "Trưa 8/12: Đại úy bị thương khi truy bắt đối tượng ma túy",
+  "cover": {
+    "title": "TRƯA 8/12: ĐẠI ÚY BỊ THƯƠNG KHI TRUY BẮT",
+    "subtitle": "Trưa Thứ Ba, 8/12/2026",
+    "teaser": "Ai đang nợ thuế nhiều nhất?"
+  },
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "outro_sub": "Nhà bạn có tin? Nhắn kênh, kênh đưa!",
+  "pin_comment": "Khu bạn đợt mưa lũ vừa rồi còn chỗ đường nào sạt lở không ạ? Bà con đi lại chú ý an toàn nhé. Bấm LƯU bài để tiện tra cứu ạ.",
+  "caption": {
+    "tiktok": "Điểm tin trưa 8/12: đại úy công an bị thương khi truy bắt đối tượng ma túy ở Pleiku, Gia Lai đề nghị hỗ trợ khoảng 320 tỷ đồng sau mưa lũ, công khai danh sách nợ thuế gần 1.504 tỷ đồng, cà phê tăng lên 73.600 đồng/kg. Nguồn: Báo Gia Lai, Báo Mới.",
+    "youtube": "Điểm tin trưa 8/12: đại úy công an bị thương khi truy bắt đối tượng ma túy ở Pleiku, Gia Lai đề nghị hỗ trợ khoảng 320 tỷ đồng sau mưa lũ, công khai danh sách nợ thuế gần 1.504 tỷ đồng, cà phê tăng lên 73.600 đồng/kg. Nguồn: Báo Gia Lai, Báo Mới.",
+    "facebook": "Điểm tin trưa 8/12: đại úy công an bị thương khi truy bắt đối tượng ma túy ở Pleiku, Gia Lai đề nghị hỗ trợ khoảng 320 tỷ đồng sau mưa lũ, công khai danh sách nợ thuế gần 1.504 tỷ đồng, cà phê tăng lên 73.600 đồng/kg. Nguồn: Báo Gia Lai, Báo Mới. Khu bạn đợt mưa lũ vừa rồi còn chỗ đường nào sạt lở không ạ? Bà con đi lại chú ý an toàn nhé. Bấm LƯU bài để tiện tra cứu ạ."
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ],
+  "items": [
+    {
+      "label": "An ninh • Truy bắt",
+      "category": "tinh",
+      "text": "Truy bắt người liên quan mua bán ma túy ở **phường Hội Phú**, **Đại úy Triệu Văn Chiều** bị thương, **nứt xương** tay trái. Tổ công tác vẫn khống chế được đối tượng, thu giữ chất nghi ma túy.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/gia-lai-dai-uy-cong-an-bi-thuong-khi-truy-bat-doi-tuong-mua-ban-ma-tuy-c56699983.epi",
+      "published": "2026-12-08T10:09:00+07:00",
+      "ai_prompt": "Police motorbike on a night street in the Central Highlands, no people"
+    },
+    {
+      "label": "Mưa lũ • Xin 320 tỷ",
+      "category": "khu-vuc",
+      "text": "Mưa lũ **26-30/11** làm ngập **3.327 hộ**, thiệt hại sơ bộ hơn **182 tỷ đồng**. Tỉnh đề nghị Trung ương hỗ trợ khoảng **320 tỷ đồng** để khắc phục, di dời dân khỏi nơi dễ sạt lở.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/mua-lu-cuoi-thang-11-gay-nhieu-thiet-hai-gia-lai-de-nghi-trung-uong-ho-tro-khoang-320-ty-dong-post607199.html",
+      "published": "2026-12-08T08:32:22+07:00",
+      "ai_prompt": "Flooded rural road and rice fields in central Vietnam, no people"
+    },
+    {
+      "label": "Tòa án • 7 bị cáo",
+      "category": "tinh",
+      "text": "Từ xô xát ở quán nhậu đường Hùng Vương (**phường Diên Hồng**) làm **1 người chết**, nhiều người bị thương, **7 bị cáo** ra tòa ngày **7/12** và lãnh án tù về tội giết người, gây rối trật tự.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-7-bi-cao-lanh-an-tu-vi-giet-nguoi-gay-roi-trat-tu-cong-cong-post607178.html",
+      "published": "2026-12-08T03:58:13+07:00",
+      "ai_prompt": "Empty courtroom in Vietnam with wooden benches, no people",
+      "image": "ai:Empty courtroom in Vietnam with wooden benches, no people"
+    },
+    {
+      "label": "Thuế • Công khai nợ",
+      "category": "khu-vuc",
+      "text": "Thuế tỉnh công khai **211 người nộp thuế** còn nợ, tổng gần **1.504 tỷ đồng** (tính đến **31/10**). Đứng đầu là **Bamboo Airways** gần **412 tỷ**, Tập đoàn **FLC** hơn **48 tỷ**.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/bamboo-airways-flc-cung-loat-dai-gia-du-an-ngan-ty-no-thue-tai-gia-lai-c56699332.epi",
+      "published": "2026-12-08T09:04:00+07:00",
+      "ai_prompt": "Stack of tax documents and a calculator on a desk, no people, no readable text"
+    },
+    {
+      "label": "Túi tiền • Cà phê tăng",
+      "category": "tinh",
+      "text": "Sáng **8/12**, cà phê Gia Lai bật tăng **800 đồng/kg**, lên **73.600 đồng/kg**; hồ tiêu đứng giá.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-nong-san-hom-nay-8-12-ca-phe-bat-tang-800-1000-dongkg-ho-tieu-van-dung-gia-post607212.html",
+      "published": "2026-12-08T08:30:00+07:00",
+      "ai_prompt": "Roasted coffee beans in woven baskets, no people"
+    },
+    {
+      "label": "APEC • Quà đại biểu",
+      "category": "khu-vuc",
+      "text": "Tiệc tối **7/12** đãi đại biểu APEC có **trống trận Tây Sơn**, võ Bình Định, cồng chiêng. Quà tặng gồm khăn thổ cẩm và **đôi dép** thân thiện môi trường.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gala-dinner-isom-apec-2027-lan-toa-thong-diep-bao-ve-moi-truong-post607184.html",
+      "published": "2026-12-08T04:27:18+07:00",
+      "ai_prompt": "Traditional drums and gongs on a stage, no people"
+    },
+    {
+      "label": "Công trình • Bó tre",
+      "category": "khu-vuc",
+      "text": "Trung tâm hội nghị **Anya Center** tại **3 Nguyễn Trung Tín** (Quy Nhơn Nam) đang dần hoàn thiện: **5 tầng nổi**, khoảng **9.818 m²** sàn, kiến trúc lấy cảm hứng từ **bó tre**.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/gia-lai-trung-tam-hoi-nghi-moi-gay-chu-y-voi-kien-truc-doc-dao-tu-hinh-tuong-bo-tre-c56697064.epi",
+      "published": "2026-12-07T21:17:00+07:00",
+      "ai_prompt": "Modern convention center building with bamboo inspired facade, no people"
+    },
+    {
+      "label": "Sinh kế • Tặng con giống",
+      "category": "tinh",
+      "text": "**36 nạn nhân bom mìn** ở Hoài Nhơn, Hoài Nhơn Tây, Bồng Sơn được cấp **31 con bò** sinh sản, **30 heo giống** cùng thức ăn chăn nuôi.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/ho-tro-sinh-ke-cho-36-nan-nhan-bom-min-tai-gia-lai-post607177.html",
+      "published": "2026-12-08T03:46:24+07:00",
+      "ai_prompt": "Young cows in a small farm barn in rural Vietnam, no people"
+    },
+    {
+      "label": "Nghĩa tình • Đề Gi",
+      "category": "tinh",
+      "text": "Đồn Biên phòng Cát Khánh trao **15 triệu đồng** cho bà cụ **68 tuổi** ở **xã Đề Gi**, người đang một mình nuôi **3 cháu nhỏ** sau khi con trai mất vì tai nạn điện.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/don-bien-phong-cat-khanh-ho-tro-gia-dinh-co-hoan-canh-kho-khan-post607172.html",
+      "published": "2026-12-08T07:24:19+07:00",
+      "ai_prompt": "Simple rural house in a coastal village in Vietnam, warm light, no people",
+      "image": "ai:Simple rural house in a coastal village in Vietnam, warm light, no people"
+    },
+    {
+      "label": "Học đường • An toàn",
+      "category": "tinh",
+      "text": "Hơn **2.300 học sinh** THCS Phạm Hồng Thái (**phường Pleiku**) học cách phòng tránh **bạo lực học đường**, bắt nạt trên mạng, được khuyến khích lên tiếng khi cần giúp đỡ.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/hon-2300-hoc-sinh-truong-thcs-pham-hong-thai-tham-gia-chuong-trinh-khong-mot-minh-ket-noi-de-khong-ton-thuong-post607217.html",
+      "published": "2026-12-08T10:16:24+07:00",
+      "ai_prompt": "Empty schoolyard with red flag and trees in Vietnam, no people",
+      "image": "ai:Empty schoolyard with red flag and trees in Vietnam, no people"
+    },
+    {
+      "label": "Biển • Rác nhựa",
+      "category": "khu-vuc",
+      "text": "Gia Lai bàn mô hình xử lý **rác nhựa nghề cá**, định hướng lập trung tâm thu hồi ngư cụ cũ để đưa rác từ biển về bờ phân loại, tái chế.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/tham-van-lua-chon-mo-hinh-quan-ly-rac-thai-nhua-nghe-ca-post607220.html",
+      "published": "2026-12-08T09:47:16+07:00",
+      "ai_prompt": "Fishing boats and nets at a harbor in central Vietnam, no people"
+    },
+    {
+      "label": "Bóng đá • U19",
+      "category": "tinh",
+      "text": "**HAGL** đăng cai bảng C vòng loại **U19 Quốc gia** tại Hàm Rồng. Giải đá từ **15/12**, bảng C có **5 đội**, gồm cả đội trẻ Gia Lai.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/hagl-dang-cai-vong-loai-bang-c-giai-u19-quoc-gia-post607219.html",
+      "published": "2026-12-08T09:47:40+07:00",
+      "ai_prompt": "Green football pitch at a training center in the highlands, no people"
+    }
+  ]
+}
