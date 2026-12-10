@@ -1,0 +1,147 @@
+{
+  "type": "digest",
+  "brand": [
+    "QUY NHƠN",
+    "24H QUA"
+  ],
+  "output": "anh",
+  "date": "2026-12-10",
+  "session": "toi",
+  "region": "Quy Nhơn",
+  "province": "Gia Lai",
+  "title": "Điểm tin tối 10/12: Dầu diesel giảm gần 1.000 đồng/lít; thêm khu nứt núi ở An Vinh",
+  "tiktok_title": "Tối 10/12: Dầu diesel giảm gần 1.000 đồng, xăng tăng nhẹ",
+  "cover": {
+    "title": "TỐI 10/12: GIÁ XĂNG DẦU MỚI",
+    "subtitle": "Tối Thứ Năm, 10/12/2026",
+    "teaser": "Giá mỗi lít giờ là bao nhiêu?"
+  },
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "outro_sub": "Nhà bạn có tin? Nhắn kênh, kênh đưa!",
+  "pin_comment": "Nhà bà con dùng gas nhớ kiểm tra dây và van thường xuyên nhé. Trẻ trong nhà cần khám tim thì lưu lịch 15-18/12 ạ. Bấm LƯU bài để tiện tra cứu ạ.",
+  "caption": {
+    "tiktok": "Điểm tin tối 10/12: xăng tăng nhẹ, dầu diesel giảm gần 1.000 đồng/lít từ 15h, thêm khu nứt núi ở An Vinh đe dọa 35 hộ, khám tim bẩm sinh miễn phí cho trẻ 15-18/12, cà phê Gia Lai còn 70.800 đồng/kg. Nguồn: Báo Gia Lai.",
+    "youtube": "Điểm tin tối 10/12: xăng tăng nhẹ, dầu diesel giảm gần 1.000 đồng/lít từ 15h, thêm khu nứt núi ở An Vinh đe dọa 35 hộ, khám tim bẩm sinh miễn phí cho trẻ 15-18/12, cà phê Gia Lai còn 70.800 đồng/kg. Nguồn: Báo Gia Lai.",
+    "facebook": "Điểm tin tối 10/12: xăng tăng nhẹ, dầu diesel giảm gần 1.000 đồng/lít từ 15h, thêm khu nứt núi ở An Vinh đe dọa 35 hộ, khám tim bẩm sinh miễn phí cho trẻ 15-18/12, cà phê Gia Lai còn 70.800 đồng/kg. Nguồn: Báo Gia Lai. Nhà bà con dùng gas nhớ kiểm tra dây và van thường xuyên nhé. Trẻ trong nhà cần khám tim thì lưu lịch 15-18/12 ạ. Bấm LƯU bài để tiện tra cứu ạ."
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ],
+  "items": [
+    {
+      "label": "Cần lưu • Giá xăng dầu",
+      "category": "khu-vuc",
+      "text": "Từ **15 giờ 10/12**: E5 RON92 **17.928 đồng/lít** (tăng 84), E10 RON95 **18.733 đồng** (tăng 151); dầu diesel giảm **982 đồng**, còn **23.805 đồng/lít**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/chieu-10-12-xang-quay-dau-tang-dau-diesel-giam-gan-1000-donglit-post607470.html",
+      "published": "2026-12-10T15:22:10+07:00",
+      "ai_prompt": "Fuel pump nozzles at a gas station in Vietnam, close up, no people, no readable text"
+    },
+    {
+      "label": "Sạt lở • An Vinh",
+      "category": "khu-vuc",
+      "text": "Đoàn liên sở kiểm tra thực địa **xã An Vinh**: ngoài làng Đồng Mít, khu Goi Ra Hách (thôn 6) cũng có vết nứt núi hơn **100 m**, đe dọa **35 hộ, 156 người**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/kiem-tra-thuc-dia-khu-vuc-sat-lo-tai-xa-an-vinh-post607436.html",
+      "published": "2026-12-10T15:13:05+07:00",
+      "ai_prompt": "Cracked mountain slope above a small village in central Vietnam, no people"
+    },
+    {
+      "label": "Nhà ở • 210 căn hộ",
+      "category": "khu-vuc",
+      "text": "Sở Xây dựng xác nhận **210 căn hộ** chung cư trên đường Huỳnh Tấn Phát (**phường Quy Nhơn**) đủ điều kiện kinh doanh; dự án **chưa được bán** cho người nước ngoài.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/bo-sung-nguon-cung-210-can-ho-chung-cu-thuong-mai-tai-phuong-quy-nhon-post607474.html",
+      "published": "2026-12-10T16:08:53+07:00",
+      "ai_prompt": "Apartment tower under construction in a coastal city in Vietnam, no people"
+    },
+    {
+      "label": "Túi tiền • Cà phê",
+      "category": "tinh",
+      "text": "Sáng **10/12**, cà phê Gia Lai giảm thêm **800 đồng/kg**, còn **70.800 đồng/kg**; hồ tiêu tăng nhẹ lên **128.000 đồng/kg**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-nong-san-hom-nay-10-12-ca-phe-gia-lai-mat-them-800-dongkg-ho-tieu-tang-nhe-post607417.html",
+      "published": "2026-12-10T08:30:00+07:00",
+      "ai_prompt": "Roasted coffee beans and black peppercorns in woven baskets, no people"
+    },
+    {
+      "label": "Cần lưu • Khám tim",
+      "category": "tinh",
+      "text": "Từ **15 đến 18/12**, Bệnh viện Hùng Vương Gia Lai (**phường Hội Phú**) cùng Bệnh viện Đà Nẵng khám sàng lọc **tim bẩm sinh miễn phí** cho trẻ em trong tỉnh.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/kham-sang-loc-benh-tim-bam-sinh-mien-phi-cho-tre-em-gia-lai-post607350.html",
+      "published": "2026-12-10T06:37:57+07:00",
+      "ai_prompt": "Stethoscope and a small heart model on a clinic desk, no people"
+    },
+    {
+      "label": "Y tế • Chạy thận",
+      "category": "khu-vuc",
+      "text": "Bệnh viện khu vực **Bồng Sơn** mở đơn nguyên thận nhân tạo ở khu nhà mới; dự kiến đến **cuối tháng 12** nâng tổng số lên **15 máy** chạy thận.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/benh-vien-da-khoa-khu-vuc-bong-son-trien-khai-them-10-may-chay-than-nhan-tao-post607355.html",
+      "published": "2026-12-10T04:59:00+07:00",
+      "ai_prompt": "Dialysis machines in a clean hospital room, no people"
+    },
+    {
+      "label": "An toàn • Rò rỉ gas",
+      "category": "tinh",
+      "text": "Cảnh sát PCCC khuyên hộ dân, quán ăn **lắp thiết bị cảnh báo rò rỉ gas**, kiểm tra dây dẫn thường xuyên và biết cách xử lý khi có sự cố.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/canh-sat-pccc-khuyen-cao-lap-thiet-bi-bao-ro-ri-gas-phong-ngua-hiem-hoa-chay-no-post607473.html",
+      "published": "2026-12-10T17:36:25+07:00",
+      "ai_prompt": "Gas cylinder and gas stove in a home kitchen, no people"
+    },
+    {
+      "label": "Chia sẻ • Pờ Tó",
+      "category": "tinh",
+      "text": "Một bà cụ hộ cận nghèo ở **xã Pờ Tó**, nuôi **3 cháu nhỏ**, bị cháy nhà hồi **7/11**, được Hội Chữ thập đỏ trao **25 triệu đồng**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/hoi-chu-thap-do-gia-lai-trao-25-trieu-dong-ho-tro-gia-dinh-bi-hoa-hoan-o-xa-po-to-post607356.html",
+      "published": "2026-12-10T05:13:47+07:00",
+      "ai_prompt": "Simple rural house in the Central Highlands in warm morning light, no people",
+      "image": "ai:Simple rural house in the Central Highlands in warm morning light, no people"
+    },
+    {
+      "label": "Biển • Nuôi công nghệ cao",
+      "category": "khu-vuc",
+      "text": "Gia Lai tính mở rộng vùng nuôi biển lên gần **3.200 ha**. Ở **Nhơn Hải**, hợp tác xã đã nuôi thử **1.500 con** cá bớp bằng lồng HDPE.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-mo-rong-khong-gian-nuoi-bien-theo-huong-cong-nghiep-post607400.html",
+      "published": "2026-12-10T10:22:23+07:00",
+      "ai_prompt": "Round fish farming cages floating on calm blue sea, no people"
+    },
+    {
+      "label": "HĐND • Tăng trưởng",
+      "category": "khu-vuc",
+      "text": "Ngày **10/12**, đại biểu HĐND tỉnh thảo luận các điểm nghẽn: đầu tư công, đất đai, hạ tầng, ma túy, sinh kế; mục tiêu năm **2027** tăng trưởng từ **10%**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/trien-khai-dong-bo-cac-giai-phap-tao-dong-luc-tang-truong-2-con-so-post607457.html",
+      "published": "2026-12-10T13:36:48+07:00",
+      "ai_prompt": "Meeting room with a round table and microphones, no people"
+    },
+    {
+      "label": "Văn hóa • Lúa mới",
+      "category": "tinh",
+      "text": "Sau **hàng chục năm** gián đoạn, người Bahnar làng **Kdung** (xã Hra) làm lại **lễ mừng lúa mới** sáng **10/12**, tạ ơn Mẹ Lúa, cầu mùa no đủ.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/lang-kdung-phuc-dung-le-mung-lua-moi-cua-nguoi-bahnar-post607469.html",
+      "published": "2026-12-10T16:14:39+07:00",
+      "ai_prompt": "Rice sheaves and ceramic jars in a highland stilt house, no people"
+    },
+    {
+      "label": "Bóng đá • Tuyển sinh",
+      "category": "tinh",
+      "text": "Học viện **LPBank HAGL** tuyển cầu thủ nhí sinh năm **2014** và em nổi trội sinh **2015** trong ngày **2-3/1/2027** tại Hàm Rồng.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/hoc-vien-lpbank-hagl-tuyen-sinh-tim-kiem-tai-nang-tre-post607430.html",
+      "published": "2026-12-10T10:22:07+07:00",
+      "ai_prompt": "Small footballs and training cones on a green pitch, no people",
+      "image": "ai:Small footballs and training cones on a green pitch, no people"
+    }
+  ]
+}
