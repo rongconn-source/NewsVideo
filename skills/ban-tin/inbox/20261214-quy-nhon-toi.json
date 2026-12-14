@@ -1,0 +1,148 @@
+{
+  "type": "digest",
+  "brand": [
+    "QUY NHƠN",
+    "24H QUA"
+  ],
+  "output": "anh",
+  "date": "2026-12-14",
+  "session": "toi",
+  "region": "Quy Nhơn",
+  "province": "Gia Lai",
+  "title": "Điểm tin tối 14/12: Truy nã đặc biệt 2 người; 139 nhà ở Bình An chưa đồng ý mức đền bù",
+  "tiktok_title": "Tối 14/12: Truy nã đặc biệt 2 người, 139 nhà chưa chịu đền bù",
+  "cover": {
+    "title": "TỐI 14/12: TRUY NÃ ĐẶC BIỆT 2 NGƯỜI Ở GIA LAI",
+    "subtitle": "Tối Thứ Hai, 14/12/2026",
+    "teaser": "139 nhà ở Bình An: đền bù ra sao?"
+  },
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "outro_sub": "Nhà bạn có tin? Nhắn kênh, kênh đưa!",
+  "pin_comment": "Ai biết thông tin người đang bị truy nã, bà con báo công an nơi gần nhất nhé. Đừng gửi ảnh căn cước hay mã OTP cho người lạ. Bấm LƯU bài để tiện xem lại lịch vé tàu Tết ạ.",
+  "caption": {
+    "tiktok": "Điểm tin tối 14/12: truy nã đặc biệt 2 người liên quan ma túy; 139 nhà ở Bình An chưa đồng ý mức đền bù; cảnh báo lấy cắp căn cước lập công ty “ma” ở Quy Nhơn Nam; vé tàu Tết đã mở bán; đến 2030 Gia Lai có 28 đô thị. Nguồn: Báo Gia Lai, Báo Mới.",
+    "youtube": "Điểm tin tối 14/12: truy nã đặc biệt 2 người liên quan ma túy; 139 nhà ở Bình An chưa đồng ý mức đền bù; cảnh báo lấy cắp căn cước lập công ty “ma” ở Quy Nhơn Nam; vé tàu Tết đã mở bán; đến 2030 Gia Lai có 28 đô thị. Nguồn: Báo Gia Lai, Báo Mới.",
+    "facebook": "Điểm tin tối 14/12: truy nã đặc biệt 2 người liên quan ma túy; 139 nhà ở Bình An chưa đồng ý mức đền bù; cảnh báo lấy cắp căn cước lập công ty “ma” ở Quy Nhơn Nam; vé tàu Tết đã mở bán; đến 2030 Gia Lai có 28 đô thị. Nguồn: Báo Gia Lai, Báo Mới. Ai biết thông tin người đang bị truy nã, bà con báo công an nơi gần nhất nhé. Đừng gửi ảnh căn cước hay mã OTP cho người lạ. Bấm LƯU bài để tiện xem lại lịch vé tàu Tết ạ."
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ],
+  "items": [
+    {
+      "label": "Truy nã • Ma túy",
+      "category": "tinh",
+      "text": "Công an **truy nã đặc biệt** T.Q.B (SN 1999) và P.T.K (SN 2005) về tổ chức sử dụng **ma túy** tại một cơ sở lưu trú ở phường **Diên Hồng** hồi tháng 7.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/truy-na-dac-biet-2-doi-tuong-to-chuc-bay-lac-o-alva-villa-post607786.html",
+      "published": "2026-12-14T15:13:09+07:00",
+      "ai_prompt": "Police patrol car with blue lights on a city street at night, no people, no readable text",
+      "image": "ai:Police patrol car with blue lights on a city street at night, no people, no readable text"
+    },
+    {
+      "label": "Cao tốc • Đền bù",
+      "category": "khu-vuc",
+      "text": "Vụ **139 nhà** ở xã **Bình An** ảnh hưởng do xe chở vật liệu cao tốc: đa số hộ **chưa đồng ý** mức đền bù. Ngày **14/12**, chủ đầu tư gửi dân biên bản giám định.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/thong-tin-moi-vu-139-nha-dan-bi-nut-do-thi-cong-cao-toc-o-gia-lai-c56754007.epi",
+      "published": "2026-12-14T17:34:00+07:00",
+      "ai_prompt": "Cracked plaster wall of a rural house, close-up, no people"
+    },
+    {
+      "label": "Học đường • Xác minh",
+      "category": "tinh",
+      "text": "Công an đã làm rõ vụ nam sinh lớp 10 ở xã **Chư Prông** bị đánh trước cổng trường chiều **8/12**. Một học sinh rủ thêm **5** bạn lớp 9 đến đánh vì mâu thuẫn.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/xac-minh-vu-nam-sinh-lop-10-bi-danh-hoi-dong-o-xa-chu-prong-post607526.html",
+      "published": "2026-12-14T16:22:17+07:00",
+      "ai_prompt": "Closed iron school gate at dusk in a highland town, no people, no readable text",
+      "image": "ai:Closed iron school gate at dusk in a highland town, no people, no readable text"
+    },
+    {
+      "label": "Cảnh giác • CCCD",
+      "category": "khu-vuc",
+      "text": "Công an phường **Quy Nhơn Nam**: có người bỗng thành **giám đốc công ty “ma”**, gánh nợ thuế lớn. Đừng gửi ảnh **căn cước**, mã OTP cho người lạ.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/canh-giac-voi-chieu-tro-lay-cap-thong-tin-ca-nhan-de-lap-cong-ty-ma-post607770.html",
+      "published": "2026-12-14T13:25:53+07:00",
+      "ai_prompt": "Hand holding a smartphone with a blurred blank screen next to a generic blank card on a desk, no text"
+    },
+    {
+      "label": "Tết • Vé tàu",
+      "category": "khu-vuc",
+      "text": "Đã mở bán vé **tàu Tết 2027** (chạy **22/1 – 28/2**). Chặng TP.HCM – **Diêu Trì** ngày 27/1 giá từ **900.000** đến **1,469 triệu đồng**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/bao-dam-nhu-cau-di-lai-dip-tet-post607737.html",
+      "published": "2026-12-14T16:20:18+07:00",
+      "ai_prompt": "Passenger train arriving at a small Vietnamese station, no people, no text",
+      "image": "ai:Passenger train arriving at a small Vietnamese station, no people, no text"
+    },
+    {
+      "label": "Đất đai • Tà Súc",
+      "category": "khu-vuc",
+      "text": "Đền bù cụm công nghiệp **Tà Súc** (xã Vĩnh Quang) dự kiến hơn **72 tỷ đồng**, gấp **2,14 lần** tính toán ban đầu vì phải xác minh lại đất dân đang canh tác.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/go-vuong-giai-phong-mat-bang-cum-cong-nghiep-ta-suc-post607740.html",
+      "published": "2026-12-14T16:06:27+07:00",
+      "ai_prompt": "Aerial view of hilly farmland with young acacia trees, no people"
+    },
+    {
+      "label": "Quy hoạch • Đô thị",
+      "category": "tinh",
+      "text": "Đến **2030**, Gia Lai định hướng có **28 đô thị**, trong đó **Quy Nhơn, Pleiku, Hoài Nhơn, An Khê** là đô thị loại II.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/phat-trien-do-thi-khoi-thong-nguon-luc-o-co-so-post607739.html",
+      "published": "2026-12-14T08:58:54+07:00",
+      "ai_prompt": "Aerial view of a coastal Vietnamese city, no readable text"
+    },
+    {
+      "label": "Lịch sử • Tây Sơn",
+      "category": "tinh",
+      "text": "Ngày **14/12**, xã **Tây Sơn** làm lễ giỗ **224 năm** ngày mất Đô đốc **Bùi Thị Xuân**, nữ tướng nổi tiếng với tài chỉ huy đội tượng binh.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/le-gio-tuong-niem-224-nam-ngay-mat-do-doc-bui-thi-xuan-post607777.html",
+      "published": "2026-12-14T15:19:59+07:00",
+      "ai_prompt": "Incense burning at a traditional Vietnamese temple altar, no people"
+    },
+    {
+      "label": "Kiến trúc • ICISE",
+      "category": "khu-vuc",
+      "text": "Gần **120** kiến trúc sư, nghệ sĩ, sinh viên đến **ICISE Quy Nhơn** (14 – 20/12) hiến ý tưởng, có đề bài **“Quy Nhơn - Dấu xưa trong phố mới”**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/khai-mac-hoi-trai-sang-tao-kien-truc-va-nghe-thuat-lan-thu-4-post607778.html",
+      "published": "2026-12-14T16:42:58+07:00",
+      "ai_prompt": "Architecture sketches and a scale model on a studio table, no people"
+    },
+    {
+      "label": "Văn hóa • Hát bội",
+      "category": "khu-vuc",
+      "text": "Hơn **300 học sinh** phường **Quy Nhơn** và **Quy Nhơn Nam** xem hát bội, bài chòi và tự tay vẽ **mặt nạ tuồng** tại Nhà hát truyền thống tỉnh.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-hon-300-hoc-sinh-tim-hieu-nghe-thuat-hat-boi-bai-choi-post607637.html",
+      "published": "2026-12-14T16:22:40+07:00",
+      "ai_prompt": "Painted Vietnamese tuong opera masks on a table, no people"
+    },
+    {
+      "label": "Học sinh • 22/12",
+      "category": "tinh",
+      "text": "Hơn **5.800 học sinh** ở **Pleiku, Diên Hồng, Hội Phú** dự ngoại khóa chào mừng ngày **22/12**, nghe cựu chiến binh kể chuyện.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-hon-5800-hoc-sinh-tham-gia-hoat-dong-chao-mung-ngay-thanh-lap-quan-doi-nhan-dan-viet-nam-post607762.html",
+      "published": "2026-12-14T13:33:37+07:00",
+      "ai_prompt": "Vietnamese national flag flying in a schoolyard, no people"
+    },
+    {
+      "label": "Sáng tạo • Học trò",
+      "category": "tinh",
+      "text": "Nhóm **5 học sinh** THPT Pleiku làm **nụ hương, sáp thơm, tinh dầu** từ khuynh diệp Gia Lai, tự tìm cách quảng bá và bán sản phẩm.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/khoi-nguon-sang-tao-trong-hoc-sinh-sinh-vien-gia-lai-post607722.html",
+      "published": "2026-12-14T16:21:29+07:00",
+      "ai_prompt": "Eucalyptus leaves, incense cones and small essential oil bottles on a wooden table, no text"
+    }
+  ]
+}
