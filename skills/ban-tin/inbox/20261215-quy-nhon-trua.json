@@ -1,0 +1,138 @@
+{
+  "type": "digest",
+  "brand": [
+    "QUY NHƠN",
+    "24H QUA"
+  ],
+  "output": "anh",
+  "date": "2026-12-15",
+  "session": "trua",
+  "region": "Quy Nhơn",
+  "province": "Gia Lai",
+  "title": "Điểm tin trưa 15/12: Cao tốc Quy Nhơn – Chí Thạnh bong tróc; xe tải vượt đường ngang làm gãy cần chắn",
+  "tiktok_title": "Trưa 15/12: Cao tốc Quy Nhơn – Chí Thạnh mới thông xe đã bong tróc",
+  "cover": {
+    "title": "TRƯA 15/12: CAO TỐC QUY NHƠN – CHÍ THẠNH BONG TRÓC",
+    "subtitle": "Trưa Thứ Ba, 15/12/2026",
+    "teaser": "Xe tải vượt đường sắt bị phạt bao nhiêu?"
+  },
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "outro_sub": "Nhà bạn có tin? Nhắn kênh, kênh đưa!",
+  "pin_comment": "Bà con đi cao tốc chú ý giảm tốc ở đoạn mặt đường hư, qua đường sắt thấy đèn đỏ thì dừng lại nhé. Ra khỏi nhà nhớ khóa cửa. Bấm LƯU bài để tiện theo dõi ạ.",
+  "caption": {
+    "tiktok": "Điểm tin trưa 15/12: cao tốc Quy Nhơn – Chí Thạnh bong tróc, yêu cầu khắc phục; xe tải vượt đường ngang làm gãy cần chắn; CSGT ra quân cao điểm Tết; nâng cấp đường Nguyễn Tuân; 90 hộ ở Ia Rsai tránh sạt lở. Nguồn: Báo Gia Lai, Báo Mới.",
+    "youtube": "Điểm tin trưa 15/12: cao tốc Quy Nhơn – Chí Thạnh bong tróc, yêu cầu khắc phục; xe tải vượt đường ngang làm gãy cần chắn; CSGT ra quân cao điểm Tết; nâng cấp đường Nguyễn Tuân; 90 hộ ở Ia Rsai tránh sạt lở. Nguồn: Báo Gia Lai, Báo Mới.",
+    "facebook": "Điểm tin trưa 15/12: cao tốc Quy Nhơn – Chí Thạnh bong tróc, yêu cầu khắc phục; xe tải vượt đường ngang làm gãy cần chắn; CSGT ra quân cao điểm Tết; nâng cấp đường Nguyễn Tuân; 90 hộ ở Ia Rsai tránh sạt lở. Nguồn: Báo Gia Lai, Báo Mới. Bà con đi cao tốc chú ý giảm tốc ở đoạn mặt đường hư, qua đường sắt thấy đèn đỏ thì dừng lại nhé. Ra khỏi nhà nhớ khóa cửa. Bấm LƯU bài để tiện theo dõi ạ."
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ],
+  "items": [
+    {
+      "label": "Cao tốc • Bong tróc",
+      "category": "khu-vuc",
+      "text": "Cao tốc **Quy Nhơn – Chí Thạnh** thông xe từ tháng 5 đã **bong tróc, lồi lõm**. Cục Đường bộ yêu cầu khắc phục, báo cáo nguyên nhân trước **25/12**.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/cao-toc-quy-nhon-chi-thanh-van-phong-vua-thong-xe-8-thang-da-bong-troc-cuc-duong-bo-chi-dao-khan-c56758046.epi",
+      "published": "2026-12-15T09:34:00+07:00",
+      "ai_prompt": "Potholes and peeling asphalt on an empty highway, no people"
+    },
+    {
+      "label": "Giao thông • Đường sắt",
+      "category": "khu-vuc",
+      "text": "Tài xế xe tải vượt đường ngang ở **Hoài Nhơn** khi đèn đỏ đã bật, làm **gãy cần chắn**. Bị lập biên bản mức phạt **20 – 25 triệu đồng**, tước bằng lái.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-tai-xe-bi-phat-nang-vi-vuot-duong-ngang-khi-tin-hieu-canh-bao-da-bat-sang-post607801.html",
+      "published": "2026-12-15T05:14:05+07:00",
+      "ai_prompt": "Railway level crossing with barrier arm and red warning lights, no people, no readable text"
+    },
+    {
+      "label": "Tòa án • Chém nhầm",
+      "category": "tinh",
+      "text": "Mang kiếm đi đánh người, R.V (SN 2005) **chém nhầm** trúng bạn đi cùng. Tòa tuyên R.V **9 năm tù** tội giết người, thêm **1 năm 6 tháng** tội dùng vũ khí.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/mang-kiem-di-chem-nguoi-2-bi-cao-lanh-an-tu-post607788.html",
+      "published": "2026-12-15T04:54:52+07:00",
+      "ai_prompt": "Wooden judge gavel on a courtroom desk, no people, no text",
+      "image": "ai:Wooden judge gavel on a courtroom desk, no people, no text"
+    },
+    {
+      "label": "Trộm cắp • Ia Nan",
+      "category": "tinh",
+      "text": "Lợi dụng nhà vắng, **cửa không khóa**, một người đàn ông lẻn vào lấy **37,5 triệu đồng** ở xã **Ia Nan**. Công an và biên phòng đã bắt giữ ngày 12/12.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/bat-giu-doi-tuong-trom-cap-tai-san-tai-xa-ia-nan-post607829.html",
+      "published": "2026-12-15T09:23:47+07:00",
+      "ai_prompt": "Open front door of a rural Vietnamese house in afternoon light, no people",
+      "image": "ai:Open front door of a rural Vietnamese house in afternoon light, no people"
+    },
+    {
+      "label": "CSGT • Cao điểm Tết",
+      "category": "khu-vuc",
+      "text": "Từ **15/12** đến **28/2/2027**, CSGT Gia Lai ra quân cao điểm, xử lý nghiêm lỗi **nồng độ cồn, tốc độ**, sai làn, chở quá người, quá tải.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-ra-quan-cao-diem-bao-dam-atgt-dip-tet-nguyen-dan-dinh-mui-2027-post607834.html",
+      "published": "2026-12-15T09:57:02+07:00",
+      "ai_prompt": "Traffic police motorcycles parked in a row, no people"
+    },
+    {
+      "label": "Đường phố • An Phú",
+      "category": "tinh",
+      "text": "Phường **An Phú** chi **13 tỷ đồng** nâng cấp hơn **1 km** đường **Nguyễn Tuân** xuống cấp, đang dọn mặt bằng, thi công dự kiến **280 ngày**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/phuong-an-phu-dau-tu-13-ty-dong-sua-chua-nang-cap-duong-nguyen-tuan-post607841.html",
+      "published": "2026-12-15T11:09:48+07:00",
+      "ai_prompt": "Road construction with an excavator leveling a village street, no people"
+    },
+    {
+      "label": "Sạt lở • Ia Rsai",
+      "category": "tinh",
+      "text": "Sống thấp thỏm vì **sạt lở** bên sông Ba, **90 hộ** ở xã **Ia Rsai** được bố trí đến nơi ở mới an toàn hơn, nhiều căn nhà đang dần hoàn thiện.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/ia-rsai-som-on-dinh-cuoc-song-cho-nguoi-dan-vung-thien-tai-post607543.html",
+      "published": "2026-12-15T07:27:05+07:00",
+      "ai_prompt": "Riverbank erosion beside a village in the highlands, no people"
+    },
+    {
+      "label": "Đầu tư • Nông lâm",
+      "category": "tinh",
+      "text": "**10 tháng** 2026, Gia Lai thu hút **57 dự án** nông, lâm, thủy sản với hơn **14.509 tỷ đồng**, nhiều vốn vào chăn nuôi quy mô lớn và chế biến.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/hut-dong-von-lon-vao-linh-vuc-nong-lam-nghiep-post605457.html",
+      "published": "2026-12-15T07:51:17+07:00",
+      "ai_prompt": "Aerial view of large plantation fields in the Central Highlands, no people"
+    },
+    {
+      "label": "Tiếp sức • Xe đạp",
+      "category": "tinh",
+      "text": "**40 học sinh** khó khăn ở **Vĩnh Quang, Vĩnh Thạnh, Vĩnh Thịnh** được tặng xe đạp, mỗi chiếc hơn **1,6 triệu đồng**, để đến trường đỡ vất vả.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-trao-tang-40-xe-dap-cho-hoc-sinh-co-hoan-canh-kho-khan-post607824.html",
+      "published": "2026-12-15T08:39:46+07:00",
+      "ai_prompt": "Row of new bicycles in a schoolyard, no people"
+    },
+    {
+      "label": "Sinh viên • Quy Hòa",
+      "category": "khu-vuc",
+      "text": "Sinh viên **Đại học Quang Trung** cùng nhà hảo tâm đến thăm, tặng quà bà con **làng phong Quy Hòa** (phường Quy Nhơn Nam) chiều **10/12**.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/nhung-bai-hoc-khong-co-trong-giao-trinh-c56757060.epi",
+      "published": "2026-12-15T07:36:00+07:00",
+      "ai_prompt": "Gift bags on a table in a quiet seaside village, no people"
+    },
+    {
+      "label": "Người trẻ • Di sản",
+      "category": "tinh",
+      "text": "Anh **Đinh Cup** (32 tuổi, xã Cửu An) đến năm 25 tuổi đã thạo nghề **tạc tượng gỗ** Bahnar. Nhiều người trẻ cũng đang học cồng chiêng, đan lát.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/nguoi-tre-tiep-noi-mach-nguon-di-san-post606997.html",
+      "published": "2026-12-15T08:36:13+07:00",
+      "ai_prompt": "Carved wooden folk statues of the Central Highlands, no people"
+    }
+  ]
+}
