@@ -1,0 +1,146 @@
+{
+  "type": "digest",
+  "brand": [
+    "QUY NHƠN",
+    "24H QUA"
+  ],
+  "output": "anh",
+  "date": "2026-12-16",
+  "session": "trua",
+  "region": "Quy Nhơn",
+  "province": "Gia Lai",
+  "title": "Điểm tin trưa 16/12: Chủ vựa cúc Tết dọc sông Hà Thanh lo lắng; vé xe Tết TP.HCM – Quy Nhơn 1,05 triệu; lịch cúp điện 16–22/12",
+  "tiktok_title": "Trưa 16/12: Vựa cúc Tết sông Hà Thanh lo lắng; vé xe Tết TP.HCM – Quy Nhơn 1,05 triệu",
+  "cover": {
+    "title": "TRƯA 16/12: VỰA CÚC TẾT SÔNG HÀ THANH LO LẮNG",
+    "subtitle": "Trưa Thứ Tư, 16/12/2026",
+    "teaser": "Nhà vườn đầu tư hơn 400 triệu đồng thấp thỏm vụ hoa Tết"
+  },
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "outro_sub": "Nhà bạn có tin? Nhắn kênh, kênh đưa!",
+  "pin_comment": "Bà con nhớ bấm LƯU bài để theo dõi lịch tạm ngừng cấp điện 16–22/12 và tham khảo sớm giá vé tàu, xe về Quy Nhơn dịp Tết 2027 nhé ạ!",
+  "caption": {
+    "tiktok": "Điểm tin trưa 16/12: Chủ vựa cúc dọc sông Hà Thanh thấp thỏm vụ Tết; vé xe Tết TP.HCM – Quy Nhơn 1,05 triệu; tuyên án 24 năm tù vụ lao xe vào quán nhậu; lịch tạm ngừng cấp điện 16–22/12; thu giữ 200 đồ chơi bạo lực.",
+    "youtube": "Điểm tin trưa 16/12/2026 tại Quy Nhơn - Gia Lai: Chủ vựa cúc Tết dọc sông Hà Thanh lo thời tiết thất thường; vé xe Tết TP.HCM – Quy Nhơn 1,05 triệu đồng; quy hoạch 28 đô thị mới và lịch cúp điện 16–22/12.",
+    "facebook": "Điểm tin trưa 16/12 tại Quy Nhơn - Gia Lai: Chủ vựa cúc dọc sông Hà Thanh thấp thỏm trước vụ hoa Tết; giá vé xe Tết TP.HCM – Hoài Nhơn, Quy Nhơn 1,05 triệu đồng/vé; TAND tỉnh tuyên án 24 năm tù vụ lái ô tô lao vào quán nhậu ở Bình Dương; thu giữ 200 đồ chơi bạo lực ở Pleiku; quy hoạch 28 đô thị liên kết biển – cao nguyên; lịch tạm ngừng cấp điện 16–22/12 và giá nông sản hôm nay. Nguồn: Báo Gia Lai, Báo Mới. Bà con nhớ bấm LƯU bài để theo dõi lịch tạm ngừng cấp điện 16–22/12 và tham khảo sớm giá vé tàu, xe về Quy Nhơn dịp Tết 2027 nhé ạ!"
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ],
+  "items": [
+    {
+      "label": "Đời sống • Cúc Tết Hà Thanh",
+      "category": "khu-vuc",
+      "text": "Dọc sông **Hà Thanh** (giáp ranh P. **Quy Nhơn** và **Quy Nhơn Đông**), nhiều nhà vườn đầu tư hơn **400 triệu đồng** trồng hàng nghìn chậu cúc Tết đang lo thời tiết thất thường, vật tư tăng cao.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/chu-vua-cuc-doc-song-ha-thanh-lo-nom-nop-c56765972.epi",
+      "published": "2026-12-15T23:25:00+07:00",
+      "ai_prompt": "Rows of potted chrysanthemum flowers in a garden beside a river in Central Vietnam, sunny morning, no people"
+    },
+    {
+      "label": "Tòa án • Án 24 năm tù",
+      "category": "tinh",
+      "text": "TAND tỉnh Gia Lai vừa tuyên phạt bị cáo Đ.V.S (SN 1998, xã **Bình Dương**) tổng cộng **24 năm tù** về 3 tội sau hành vi tháo biển số, lái ô tô lao vào quán nhậu do mâu thuẫn.",
+      "source_name": "Báo Công an Đà Nẵng / Báo Mới",
+      "source": "https://baomoi.com/bai-hoc-canh-tinh-cho-thoi-hanh-xu-con-do-coi-thuong-tinh-mang-nguoi-khac-c56767306.epi",
+      "published": "2026-12-16T08:40:00+07:00",
+      "ai_prompt": "Wooden judge gavel on a courtroom desk, no people, no text",
+      "image": "ai:Wooden judge gavel on a courtroom desk, no people, no text"
+    },
+    {
+      "label": "Kiểm tra • 200 đồ chơi bạo lực",
+      "category": "tinh",
+      "text": "Công an P. **Pleiku** phối hợp QLTT số 11 kiểm tra một hộ kinh doanh, thu giữ **200 sản phẩm đồ chơi bạo lực** dạng súng nhựa bắn đạn không rõ nguồn gốc, xuất xứ dịp cận Tết.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/thu-giu-200-san-pham-do-choi-tre-em-co-tinh-chat-bao-luc-tai-phuong-pleiku-post607883.html",
+      "published": "2026-12-16T09:18:05+07:00",
+      "ai_prompt": "Cardboard boxes sealed with tape inside a warehouse inspection room, no people, no text"
+    },
+    {
+      "label": "Vé Tết • Tuyến Quy Nhơn",
+      "category": "khu-vuc",
+      "text": "Vé tàu, xe dịp Tết 2027 bắt đầu nóng: nhiều nhà xe mới nhận cọc giữ chỗ; tuyến **TP.HCM – Hoài Nhơn, Quy Nhơn** các ngày **24–29 Tết** được thông báo mức giá **1,05 triệu đồng/vé**.",
+      "source_name": "Báo Đại Đoàn Kết / Báo Mới",
+      "source": "https://baomoi.com/cao-diem-ve-tau-xe-dip-tet-c56767536.epi",
+      "published": "2026-12-16T09:10:00+07:00",
+      "ai_prompt": "Intercity sleeper buses lined up at a bus terminal in Vietnam, morning light, no people"
+    },
+    {
+      "label": "Quy hoạch • 28 đô thị mới",
+      "category": "khu-vuc",
+      "text": "HĐND tỉnh thông qua Chương trình phát triển đô thị giai đoạn **2026–2030**, định hướng hình thành **28 đô thị đa trung tâm**, liên kết chặt chẽ không gian **biển – cao nguyên**.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/gia-lai-tai-cau-truc-khong-gian-do-thi-mo-huong-phat-trien-lien-ket-bien-cao-nguyen-c56767499.epi",
+      "published": "2026-12-16T09:00:00+07:00",
+      "ai_prompt": "Aerial panoramic view of Quy Nhon coastal city with blue ocean and green hills in Vietnam, sunny day"
+    },
+    {
+      "label": "Cao tốc • Mặt bằng đạt 100%",
+      "category": "khu-vuc",
+      "text": "Dự án thành phần 1 và 3 cao tốc **Quy Nhơn – Pleiku** đã bàn giao **100% mặt bằng**; Bộ trưởng Bộ Xây dựng yêu cầu quản lý chặt việc cấp mỏ vật liệu phục vụ thi công tuyến.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/bo-truong-tran-hong-minh-quan-ly-chat-cap-mo-vat-lieu-phuc-vu-cao-toc-quy-nhon-pleiku-c56765270.epi",
+      "published": "2026-12-15T21:02:00+07:00",
+      "ai_prompt": "Highway construction roadbed stretching across hills in Central Vietnam, no people"
+    },
+    {
+      "label": "Cẩm nang • Lịch cúp điện",
+      "category": "khu-vuc",
+      "text": "Công ty Điện lực Gia Lai thông báo kế hoạch **tạm ngừng cung cấp điện từ 16 đến 22/12** để bảo trì lưới điện; bà con nhớ tra cứu lịch khu vực mình để chủ động sinh hoạt, sản xuất.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/cong-ty-dien-luc-gia-lai-thong-bao-ke-hoach-tam-ngung-cung-cap-dien-tu-ngay-16-den-22-12-post607904.html",
+      "published": "2026-12-16T04:45:22+07:00",
+      "ai_prompt": "Electrical power transmission lines against a clear blue sky in Vietnam, no people"
+    },
+    {
+      "label": "PCCC • Diễn tập tại Quy Nhơn",
+      "category": "khu-vuc",
+      "text": "Cảnh sát PCCC tỉnh tổ chức thực tập phương án chữa cháy, cứu nạn tại tầng hầm **Khách sạn Odin** (P. **Quy Nhơn**) với tình huống giả định sự cố cháy khu vực **30 xe máy, ô tô**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/thuc-tap-phuong-an-chua-chay-va-cuu-nan-cuu-ho-tai-khach-san-odin-post607892.html",
+      "published": "2026-12-16T04:50:19+07:00",
+      "ai_prompt": "Red fire truck parked on a city street outside a modern hotel building in Vietnam, daytime"
+    },
+    {
+      "label": "Giá cả • Nông sản 16/12",
+      "category": "tinh",
+      "text": "Giá nông sản sáng **16/12** tại Gia Lai diễn biến trái chiều: cà phê giảm 200 đồng, xuống **69.800 đồng/kg**; trong khi hồ tiêu tăng 500 đồng, lên mức **129.500 đồng/kg**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-nong-san-hom-nay-16-12-ca-phe-gia-lai-mat-gia-ho-tieu-tang-tro-lai-post608923.html",
+      "published": "2026-12-16T08:30:00+07:00",
+      "ai_prompt": "Close up of dried coffee beans and black peppercorns in woven baskets, warm natural light"
+    },
+    {
+      "label": "Ngân sách • Vượt 2.050 tỷ",
+      "category": "khu-vuc",
+      "text": "Đến hết tháng 11/2026, Thuế cơ sở 1 (gồm xã đảo **Nhơn Châu**) thu ngân sách hơn **2.050 tỷ đồng**, dẫn đầu toàn tỉnh với **6/6 phường, xã** vượt tiến độ dự toán trước thời hạn.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/thue-co-so-1-diem-sang-thu-ngan-sach-post607813.html",
+      "published": "2026-12-16T08:29:33+07:00",
+      "ai_prompt": "Modern Vietnamese coastal city skyline with bustling harbor in morning sunlight"
+    },
+    {
+      "label": "Thể thao • Giải chạy 2.200 VĐV",
+      "category": "tinh",
+      "text": "Xã **Gào** gấp rút chuẩn bị Giải chạy **Gào City Trail 2027** (ngày **9–10/1/2027**), thu hút hơn **2.200 VĐV** trong nước và quốc tế tranh tài ở 3 cự ly **6 km, 12 km và 22 km**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/xa-gao-trien-khai-cong-tac-chuan-bi-giai-chay-gao-city-trail-nam-2027-post607895.html",
+      "published": "2026-12-16T08:11:55+07:00",
+      "ai_prompt": "Scenic dirt trail winding through green pine hills in Central Highlands Vietnam, sunrise, no people"
+    },
+    {
+      "label": "Giáo dục • 19 suất học bổng",
+      "category": "tinh",
+      "text": "Vietcombank Gia Lai phối hợp Trung ương Hội Sinh viên Việt Nam trao **19 suất học bổng “Vững tương lai”** năm học 2025–2026 cho học sinh, sinh viên có thành tích cao, giàu nghị lực.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/vietcombank-gia-lai-trao-19-suat-hoc-bong-vung-tuong-lai-cho-hoc-sinh-sinh-vien-post607891.html",
+      "published": "2026-12-16T08:11:27+07:00",
+      "ai_prompt": "Stack of textbooks and notebooks on a wooden classroom desk with sunlight, no people"
+    }
+  ]
+}
