@@ -333,6 +333,148 @@ def slideshow(files: list[Path], t: dict, mp4: Path) -> None:
     lst.unlink()
 
 
+def clean_tts_text(text: str) -> str:
+    """Làm sạch text để edge-tts đọc tự nhiên tiếng Việt."""
+    s = re.sub(r"\*\*(.+?)\*\*", r"\1", str(text))
+    s = s.replace("•", ",").replace("–", " đến ").replace("—", ", ").replace("->", "")
+    s = re.sub(r"\bP\.\s*", "phường ", s)
+    s = re.sub(r"\bQ\.\s*", "quận ", s)
+    s = re.sub(r"\bTT\.\s*", "thị trấn ", s)
+    s = re.sub(r"\bQL(\d+)", r"quốc lộ \1", s)
+    s = re.sub(r"\bCSGT\b", "cảnh sát giao thông", s)
+    s = re.sub(r"\bUBND\b", "ủy ban nhân dân", s)
+    s = re.sub(r"\bĐH\b", "đại học", s)
+    s = re.sub(r"\bTP\.HCM\b", "thành phố Hồ Chí Minh", s)
+    s = re.sub(r"\bEVNCPC\b", "điện lực miền Trung", s)
+    s = re.sub(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b", r"\1 tháng \2 năm \3", s)
+    s = re.sub(r"\b(\d{1,2})/(\d{1,2})\b", r"\1 tháng \2", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def audio_duration(path: Path) -> float:
+    ffprobe = shutil.which("ffprobe") or str(Path(ffmpeg()).with_name("ffprobe.exe"))
+    res = subprocess.run(
+        [ffprobe, "-v", "error", "-show_entries", "format=duration",
+         "-of", "default=noprint_wrappers=1:nokey=1", str(path)],
+        capture_output=True, text=True, check=True,
+    )
+    return float(res.stdout.strip())
+
+
+def build_video_with_tts(
+    d: dict,
+    files: list[Path],
+    out: Path,
+    mp4: Path,
+    voice: str = "vi-VN-NamMinhNeural",
+    rate: str = "+18%",
+    max_items: int | None = None,
+    max_total: float = 59.0,
+) -> tuple[float, int]:
+    """Ghép bộ slide ảnh + giọng đọc edge-tts từng slide → 1 video 9:16 ≤ max_total giây
+    (dùng đăng chéo Facebook Reels + YouTube Shorts, KHÔNG nhúng nhạc bản quyền)."""
+    import asyncio
+    try:
+        import edge_tts
+    except ImportError as e:
+        raise SystemExit("Chưa cài edge-tts. Chạy: py -X utf8 -m pip install edge-tts") from e
+
+    items = d["items"]
+    if max_items is not None and max_items > 0:
+        selected_indices = list(range(min(len(items), max_items)))
+    else:
+        selected_indices = list(range(len(items)))
+
+    cover = d.get("cover") or {}
+    tts_dir = out / "_tts"
+    if tts_dir.exists():
+        shutil.rmtree(tts_dir)
+    tts_dir.mkdir(parents=True, exist_ok=True)
+
+    async def synth_one(text: str, dest: Path) -> None:
+        cleaned = clean_tts_text(text)
+        last_err: Exception | None = None
+        for attempt in range(4):
+            try:
+                use_voice = voice if attempt < 2 else (
+                    "vi-VN-HoaiMyNeural" if voice == "vi-VN-NamMinhNeural" else "vi-VN-NamMinhNeural"
+                )
+                comm = edge_tts.Communicate(cleaned, voice=use_voice, rate=rate)
+                await comm.save(str(dest))
+                if dest.exists() and dest.stat().st_size > 500:
+                    return
+            except Exception as e:
+                last_err = e
+                await asyncio.sleep(1.5 * (attempt + 1))
+        raise RuntimeError(f"edge-tts lỗi sau 4 lần thử cho câu: {cleaned[:60]}… ({last_err})")
+
+    async def synth_all(scripts: list[str]) -> list[Path]:
+        paths = []
+        for idx, txt in enumerate(scripts):
+            p = tts_dir / f"seg_{idx:02d}.mp3"
+            await synth_one(txt, p)
+            paths.append(p)
+            await asyncio.sleep(0.35)
+        return paths
+
+    # Tạo danh sách câu đọc & slide tương ứng; nếu quá max_total thì tự cắt bớt tin cuối
+    def make_scripts(idxs: list[int]) -> tuple[list[Path], list[str]]:
+        slide_paths = [files[0]] + [files[i + 1] for i in idxs] + [files[-1]]
+        cover_line = f"{cover.get('title', 'Điểm tin Quy Nhơn')}. {cover.get('teaser', '')}."
+        scripts = [cover_line]
+        for i in idxs:
+            scripts.append(items[i]["text"])
+        scripts.append("Theo dõi Quy Nhơn 24 giờ qua để cập nhật tin nóng mỗi ngày.")
+        return slide_paths, scripts
+
+    slide_paths, scripts = make_scripts(selected_indices)
+    print(f"  · Tạo giọng đọc AI ({voice}, tốc độ {rate}) cho {len(scripts)} slide…")
+    seg_mp3s = asyncio.run(synth_all(scripts))
+    durs = [round(max(2.0, audio_duration(p) + 0.25), 2) for p in seg_mp3s]
+    total = sum(durs)
+
+    # Nếu tổng > max_total giây (mặc định 59s cho YT Shorts), tự rút gọn bớt tin cuối cho vừa khít
+    while total > max_total and len(selected_indices) > 3:
+        selected_indices = selected_indices[:-1]
+        slide_paths, scripts = make_scripts(selected_indices)
+        seg_mp3s = [seg_mp3s[0]] + seg_mp3s[1:1 + len(selected_indices)] + [seg_mp3s[-1]]
+        durs = [durs[0]] + durs[1:1 + len(selected_indices)] + [durs[-1]]
+        total = sum(durs)
+        print(f"  · Tự rút gọn còn {len(selected_indices)} tin để vừa ≤ {max_total:.0f}s (hiện {total:.1f}s)")
+
+    # Ghép từng đoạn (ảnh tĩnh + audio mp3 của slide đó) rồi nối lại
+    seg_mp4s: list[Path] = []
+    ff = ffmpeg()
+    for idx, (img, mp3, du) in enumerate(zip(slide_paths, seg_mp3s, durs)):
+        seg_out = tts_dir / f"seg_{idx:02d}.mp4"
+        run([
+            ff, "-y", "-loglevel", "error",
+            "-loop", "1", "-framerate", "30", "-i", str(img),
+            "-i", str(mp3),
+            "-vf", "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,format=yuv420p",
+            "-af", "apad",
+            "-t", f"{du:.2f}",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
+            "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k",
+            "-shortest",
+            str(seg_out),
+        ], out)
+        seg_mp4s.append(seg_out)
+
+    lst = tts_dir / "concat.txt"
+    lst.write_text("\n".join(f"file '{p.as_posix()}'" for p in seg_mp4s), encoding="utf-8")
+    run([
+        ff, "-y", "-loglevel", "error",
+        "-f", "concat", "-safe", "0", "-i", str(lst),
+        "-c", "copy", "-movflags", "+faststart",
+        str(mp4),
+    ], out)
+    # Dọn file tạm _tts
+    shutil.rmtree(tts_dir, ignore_errors=True)
+    return round(total, 1), len(selected_indices)
+
+
 def add_music(video: Path, music: Path, start: float, total: float, out: Path) -> None:
     fade_at = max(0.0, total - 2.5)
     run([ffmpeg(), "-y", "-loglevel", "error", "-i", str(video), "-ss", str(start), "-stream_loop", "-1", "-i", str(music),
@@ -431,19 +573,15 @@ def cleanup_old_files(ref_date_str: str | None = None, keep_days: int = 3) -> No
                 return None
         return None
 
-    # 1. Dọn data/output/ (xóa bản cũ > 3 ngày + xóa toàn bộ bản -video / .mp4 cũ)
+    # 1. Dọn data/output/ (xóa bản cũ > 3 ngày; giữ lại bản -video còn mới để đăng FB Reels / YT Shorts)
     if OUTPUT_DIR.exists():
         for p in list(OUTPUT_DIR.iterdir()):
             if p.name == "demo":
                 continue
             d_item = parse_item_date(p.name)
-            is_video_dir = p.is_dir() and p.name.endswith("-video")
-            if is_video_dir or (d_item and d_item < cutoff):
+            if d_item and d_item < cutoff:
                 shutil.rmtree(p, ignore_errors=True)
                 removed_count += 1
-            elif p.is_dir():
-                for mp4 in p.glob("*.mp4"):
-                    mp4.unlink(missing_ok=True)
 
     # 2. Dọn data/scan/ (xóa file scan JSON > 3 ngày)
     scan_dir = REPO_DIR / "data" / "scan"
@@ -677,7 +815,12 @@ def main() -> None:
     ap.add_argument("command", choices=["scan", "check", "render", "meta"])
     ap.add_argument("json", nargs="?", help="file bản tin JSON (check/render)")
     ap.add_argument("urls", nargs="*", help="(meta) các link bài báo cần xem ngày đăng + ảnh")
-    ap.add_argument("--mode", choices=["anh", "video"], help="ghi đè trường output trong JSON")
+    ap.add_argument("--mode", choices=["anh", "video", "ca-hai"], help="anh (mặc định) | video (kèm giọng đọc edge-tts) | ca-hai (xuất cả bộ ảnh + video FB Reels/YT Shorts)")
+    ap.add_argument("--voice", default="vi-VN-NamMinhNeural", help="(video) giọng đọc edge-tts: vi-VN-NamMinhNeural | vi-VN-HoaiMyNeural")
+    ap.add_argument("--rate", default="+18%", help="(video) tốc độ đọc edge-tts, vd. +15%%, +20%%")
+    ap.add_argument("--max-video-items", type=int, default=0, help="(video) giới hạn số tin trong video (0 = tự căn vừa ≤ 59s)")
+    ap.add_argument("--max-seconds", type=float, default=59.0, help="(video) thời lượng tối đa video (mặc định 59s cho YT Shorts)")
+    ap.add_argument("--no-tts", action="store_true", help="(video) dùng HyperFrames không giọng đọc như cũ")
     ap.add_argument("--out", type=Path, help="thư mục kết quả (mặc định data/output/<tên>-<chế độ>)")
     ap.add_argument("--preview-music", type=Path, help="file nhạc chỉ để XEM THỬ (không dùng để đăng)")
     ap.add_argument("--music-start", type=float, help="giây bắt đầu trong file nhạc xem thử")
@@ -729,7 +872,7 @@ def main() -> None:
         for e in errors:
             print("  ✗", e)
         raise SystemExit(1)
-    mode = "anh"  # Chỉ tạo bộ ảnh cuộn (Photo Mode), không tạo video .mp4 nữa
+    mode = a.mode or d.get("output") or load_config().get("default_output") or "anh"
     cleanup_old_files(d.get("date"), keep_days=3)
     n = len(d["items"])
     t = timing(n)
@@ -737,27 +880,56 @@ def main() -> None:
     if a.command == "check":
         return
 
-    out = a.out or OUTPUT_DIR / f"{a.json.stem}-{mode}"
+    out = a.out or OUTPUT_DIR / f"{a.json.stem}-{'anh' if mode == 'ca-hai' else mode}"
     out.mkdir(parents=True, exist_ok=True)
     proj = out / "_project"
-    for old in out.glob("*.mp4"):  # xoá video cũ, tránh lẫn bản
-        old.unlink()
     if mode == "anh":
+        for old in out.glob("*.mp4"):  # xoá video cũ, tránh lẫn bản
+            old.unlink()
         print("1/2 Chuẩn bị mẫu + ảnh…")
         build_project(d, proj)
         print("2/2 Chụp ảnh từng trang (chế độ ảnh lướt - không tạo file video)…")
         render_slides(proj, out, n, t)
+    elif mode == "ca-hai":
+        print("1/3 Chuẩn bị mẫu + ảnh…")
+        build_project(d, proj)
+        print("2/3 Chụp ảnh từng trang (TikTok Photo Mode + Facebook Album)…")
+        files = render_slides(proj, out, n, t)
+        import datetime
+        stamp = datetime.datetime.now().strftime("%Hh%M")
+        mp4 = out / f"{a.json.stem}_{stamp}-reels-shorts.mp4"
+        print("3/3 Dựng video dọc 9:16 kèm giọng đọc AI (FB Reels + YT Shorts)…")
+        dur, used_n = build_video_with_tts(
+            d, files, out, mp4,
+            voice=a.voice, rate=a.rate,
+            max_items=(a.max_video_items or None),
+            max_total=a.max_seconds,
+        )
+        print(f"  ✓ Video sẵn sàng: {mp4.name} ({used_n} tin · {dur}s · giọng {a.voice} · không nhúng nhạc bản quyền)")
     else:
         print("1/3 Chuẩn bị mẫu + ảnh…")
         build_project(d, proj)
         import datetime
         stamp = datetime.datetime.now().strftime("%Hh%M")
-        mp4 = out / f"{a.json.stem}_{stamp}.mp4"
-        print("2/3 Render video (HyperFrames)…")
-        run(hf("render", "-o", str(mp4)), proj)
-        print("3/3 Xong render.")
-        if a.preview_music:
-            add_music(mp4, a.preview_music, a.music_start, t["total"], out / f"{a.json.stem}_{stamp}-XEM-THU-co-nhac.mp4")
+        if a.no_tts:
+            mp4 = out / f"{a.json.stem}_{stamp}.mp4"
+            print("2/3 Render video (HyperFrames, không giọng đọc)…")
+            run(hf("render", "-o", str(mp4)), proj)
+            print("3/3 Xong render.")
+            if a.preview_music:
+                add_music(mp4, a.preview_music, a.music_start, t["total"], out / f"{a.json.stem}_{stamp}-XEM-THU-co-nhac.mp4")
+        else:
+            print("2/3 Chụp ảnh các slide…")
+            files = render_slides(proj, out, n, t)
+            mp4 = out / f"{a.json.stem}_{stamp}-reels-shorts.mp4"
+            print("3/3 Dựng video dọc 9:16 kèm giọng đọc AI (FB Reels + YT Shorts)…")
+            dur, used_n = build_video_with_tts(
+                d, files, out, mp4,
+                voice=a.voice, rate=a.rate,
+                max_items=(a.max_video_items or None),
+                max_total=a.max_seconds,
+            )
+            print(f"  ✓ Video sẵn sàng: {mp4.name} ({used_n} tin · {dur}s · giọng {a.voice} · không nhúng nhạc bản quyền)")
     write_caption(d, out)
     print(f"\nKẾT QUẢ: {out}")
     for p in sorted(out.iterdir()):
