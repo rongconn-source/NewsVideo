@@ -421,11 +421,15 @@ def build_video_with_tts(
     # Tạo danh sách câu đọc & slide tương ứng; nếu quá max_total thì tự cắt bớt tin cuối
     def make_scripts(idxs: list[int]) -> tuple[list[Path], list[str]]:
         slide_paths = [files[0]] + [files[i + 1] for i in idxs] + [files[-1]]
-        cover_line = f"{cover.get('title', 'Điểm tin Quy Nhơn')}. {cover.get('teaser', '')}."
-        scripts = [cover_line]
-        for i in idxs:
-            scripts.append(items[i]["text"])
-        scripts.append("Theo dõi Quy Nhơn 24 giờ qua để cập nhật tin nóng mỗi ngày.")
+        buoi = str(d.get("session") or "").lower()
+        buoi_text = {"sang": "sáng nay", "trua": "trưa nay", "chieu": "chiều nay", "toi": "tối nay"}.get(buoi, "hôm nay")
+        # Tự nhận câu dẫn mở đầu/kết thúc tùy chỉnh từ JSON nếu có
+        intro = d.get("tts_intro") or f"Mời các bạn đến với bản tin Quy Nhơn 24h qua trong {buoi_text} như sau."
+        outro_tts = d.get("tts_outro") or "Mời các bạn vào kênh để đọc tin tức nhiều hơn."
+        scripts = [intro]
+        for k, i in enumerate(idxs, 1):
+            scripts.append(f"Tin {k}. {items[i]['text']}")
+        scripts.append(outro_tts)
         return slide_paths, scripts
 
     slide_paths, scripts = make_scripts(selected_indices)
