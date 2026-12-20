@@ -337,6 +337,8 @@ def clean_tts_text(text: str) -> str:
     """Làm sạch text để edge-tts đọc tự nhiên tiếng Việt."""
     s = re.sub(r"\*\*(.+?)\*\*", r"\1", str(text))
     s = s.replace("•", ",").replace("–", " đến ").replace("—", ", ").replace("->", "")
+    s = re.sub(r"(\d+)\s*h\s*(\d{1,2})\b", r"\1 giờ \2", s, flags=re.IGNORECASE)
+    s = re.sub(r"(\d+)\s*h\b", r"\1 giờ", s, flags=re.IGNORECASE)
     s = re.sub(r"\bP\.\s*", "phường ", s)
     s = re.sub(r"\bQ\.\s*", "quận ", s)
     s = re.sub(r"\bTT\.\s*", "thị trấn ", s)
@@ -424,7 +426,7 @@ def build_video_with_tts(
         buoi = str(d.get("session") or "").lower()
         buoi_text = {"sang": "sáng nay", "trua": "trưa nay", "chieu": "chiều nay", "toi": "tối nay"}.get(buoi, "hôm nay")
         # Tự nhận câu dẫn mở đầu/kết thúc tùy chỉnh từ JSON nếu có
-        intro = d.get("tts_intro") or f"Mời các bạn đến với bản tin Quy Nhơn 24h qua trong {buoi_text} như sau."
+        intro = d.get("tts_intro") or f"Mời các bạn đến với bản tin Quy Nhơn 24 giờ qua trong {buoi_text} như sau."
         outro_tts = d.get("tts_outro") or "Mời các bạn vào kênh để đọc tin tức nhiều hơn."
         scripts = [intro]
         for k, i in enumerate(idxs, 1):

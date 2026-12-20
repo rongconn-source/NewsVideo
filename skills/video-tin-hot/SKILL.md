@@ -10,7 +10,7 @@ Chuyên tạo **1 video dọc 9:16 (`1080×1920`, ≤ 59s, không nhúng nhạc 
 ## 1. Phong cách kịch bản giọng đọc (ĐÃ CHỐT)
 - **KHÔNG đọc tiêu đề/teaser dài dòng của ảnh bìa đầu tiên.**
 - **Câu mở đầu (trên ảnh bìa):**
-  - Mặc định script tự đọc: `"Mời các bạn đến với bản tin Quy Nhơn 24h qua trong <buổi> nay như sau."` *(tự khớp `sang` → sáng nay, `trua` → trưa nay, `chieu` → chiều nay, `toi` → tối nay)*.
+  - Mặc định script tự đọc: `"Mời các bạn đến với bản tin Quy Nhơn 24 giờ qua trong <buổi> nay như sau."` *(tự khớp `sang` → sáng nay, `trua` → trưa nay, `chieu` → chiều nay, `toi` → tối nay)*.
   - Có thể ghi đè trực tiếp trong JSON bằng trường `"tts_intro"`.
 - **Thân bài (chỉ chọn 3–5 tin nóng nhất):**
   - Script tự đánh số tự nhiên: **`"Tin 1. ..."` → `"Tin 2. ..."` → `"Tin 3. ..."` → `"Tin 4. ..."`**.
