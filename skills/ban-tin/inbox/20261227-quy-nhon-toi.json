@@ -1,0 +1,155 @@
+{
+  "type": "digest",
+  "output": "anh",
+  "date": "2026-12-27",
+  "region": "Quy Nhơn",
+  "province": "Gia Lai",
+  "brand": ["QUY NHƠN ", "24H QUA"],
+  "chip": "",
+  "cover": {
+    "kicker": "BẢN TIN TỐI",
+    "title": "Tin tức Quy Nhơn",
+    "subtitle": "Ngày 27/12/2026",
+    "teaser": "Thực hư tin đồn hãng taxi điện mini thanh lý 400 xe ở **Quy Nhơn**?",
+    "image": "item:1",
+    "icon": "pin"
+  },
+  "items": [
+    {
+      "category": "khu-vuc",
+      "text": "Trước tin đồn thanh lý 400 xe điện, **Let's Go Taxi** lên tiếng bác bỏ, xác nhận chỉ thanh lý **50 xe Wuling Mini EV** tại **Quy Nhơn** theo kế hoạch đổi mới sang dòng xe 4 cửa.",
+      "ai_prompt": "small electric yellow and blue mini taxi cars parked neatly along a modern coastal city street in Vietnam, daytime, realistic editorial photo",
+      "image_credit": "Let's Go Taxi / Tri thức",
+      "source": "https://baomoi.com/hang-taxi-dung-xe-dien-trung-quoc-len-tieng-ve-tin-thanh-ly-400-chiec-c56856305.epi",
+      "source_name": "Tạp chí Tri thức",
+      "published": "2026-12-26T20:23:20+07:00",
+      "from_user": false
+    },
+    {
+      "category": "tinh",
+      "text": "Công an xã **Tuy Phước Đông** mời làm việc 1 công dân bình luận, chia sẻ bài xuyên tạc về hiến tạng trẻ em; cảnh báo hành vi phát tán tin sai sự thật bị phạt **10–20 triệu đồng**.",
+      "ai_prompt": "smartphone screen with social media warning alert icon on a wooden desk in Vietnam, clean realistic editorial illustration without text",
+      "image_credit": "Công an tỉnh Gia Lai",
+      "source": "https://congan.gialai.gov.vn/vi/news/canh-giac-canh-bao/canh-bao-khong-tham-gia-dang-tai-tuong-tac-cac-hoi-nhom-co-tinh-chat-xuyen-tac-ve-hien-tang-tre-em-tren-khong-gian-mang-16869.html",
+      "source_name": "Công an tỉnh Gia Lai",
+      "published": "2026-12-27T10:34:00+07:00",
+      "from_user": false
+    },
+    {
+      "category": "khu-vuc",
+      "text": "Ngày **27/12**, CSGT **Gia Lai** thử nghiệm **nhận diện khuôn mặt** kèm CCCD gắn chip tại Trung tâm sát hạch lái xe (**phường Quy Nhơn Bắc**) chống thi hộ, dự kiến áp dụng từ **1/1/2027**.",
+      "ai_prompt": "driving test center courtyard in Vietnam with training cars and modern biometric verification terminal, bright daylight",
+      "image_credit": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-thu-nghiem-nhan-dien-khuon-mat-trong-sat-hach-giay-phep-lai-xe-post610044.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-12-27T10:57:05+07:00",
+      "from_user": false
+    },
+    {
+      "category": "tinh",
+      "text": "Công an xã **Tuy Phước Đông** cảnh báo thủ đoạn giả danh công an, BHXH dọa dừng lương hưu để dụ người cao tuổi cài **app VNeID giả** chứa mã độc, chiếm quyền điện thoại lấy sạch tiền.",
+      "ai_prompt": "elderly person in Vietnam looking cautiously at a smartphone receiving an incoming call, warm indoor lighting, realistic photography",
+      "image_credit": "Công an tỉnh Gia Lai",
+      "source": "https://congan.gialai.gov.vn/vi/news/canh-giac-canh-bao/canh-giac-thu-doan-gia-danh-can-bo-huong-dan-tich-hop-giay-to-an-sinh-xa-hoi-tren-vneid-de-lua-dao-16870.html",
+      "source_name": "Công an tỉnh Gia Lai",
+      "published": "2026-12-27T10:48:00+07:00",
+      "from_user": false
+    },
+    {
+      "category": "khu-vuc",
+      "text": "Tối nay **27/12**, khu chung cư **IEC Residences Quy Nhơn** (phường Quy Nhơn Bắc) tổ chức hội chợ hơn **20 gian hàng**, check-in công viên nhạc nước **5.000 m²** và **bắn pháo hoa lúc 22h**.",
+      "ai_prompt": "festive evening night market with food stalls, colorful lanterns and fireworks over a modern apartment park in coastal Vietnam",
+      "image_credit": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-soi-dong-hoi-cho-am-thuc-mua-sam-tai-iec-residences-quy-nhon-post610055.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-12-27T14:39:20+07:00",
+      "from_user": false
+    },
+    {
+      "category": "khu-vuc",
+      "text": "Dịp Tết 2027, chặng bay **TP.HCM – Quy Nhơn** từ 23–28 tháng Chạp đã đặt kín **92%–97,49%** chỗ, chặng **Pleiku** đạt **93,63%**; chiều **Quy Nhơn – TP.HCM** mùng 4–10 Tết cũng kín trên **90%**.",
+      "ai_prompt": "commercial passenger airplanes parked at a busy Vietnamese airport terminal under clear sky, travel season atmosphere",
+      "image_credit": "VietnamPlus",
+      "source": "https://baomoi.com/nhieu-duong-bay-den-di-tp-hcm-dip-tet-nguyen-dan-2027-da-gan-het-ve-c56858673.epi",
+      "source_name": "VietnamPlus",
+      "published": "2026-12-27T10:09:00+07:00",
+      "from_user": false
+    },
+    {
+      "category": "tinh",
+      "text": "UBND tỉnh **Gia Lai** yêu cầu tăng cường kiểm soát tàu bay không người lái (**UAV/flycam**), công khai vùng cấm bay và xử lý nghiêm vi phạm quanh **Sân bay Phù Cát** và **Sân bay Pleiku**.",
+      "ai_prompt": "airport runway in Vietnam with air traffic control tower and clear sky representing aviation safety zone, editorial photo",
+      "image_credit": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-tang-cuong-phong-ngua-tau-bay-khong-nguoi-lai-de-doa-an-toan-hang-khong-post609989.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-12-26T20:33:12+07:00",
+      "from_user": false
+    },
+    {
+      "category": "tinh",
+      "text": "Từ **1/1/2027**, mức đóng **BHXH tự nguyện** tối thiểu tại **Gia Lai** tăng từ 330.000 lên **484.000 đồng/tháng**; người dân trong tỉnh được ngân sách hỗ trợ tối đa **387.200 đồng/tháng**.",
+      "ai_prompt": "Vietnamese citizens consulting at a bright modern social insurance public service office counter, realistic photo",
+      "image_credit": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/dieu-chinh-muc-dong-bhxh-tu-nguyen-toi-thieu-len-484000-dongnguoithang-tu-1-1-2027-post609843.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-12-27T09:57:31+07:00",
+      "from_user": false
+    },
+    {
+      "category": "khu-vuc",
+      "text": "**Quy Nhơn – Gia Lai** đón Tết Dương lịch 2027 với đêm **Countdown**, khánh thành **cột cờ Chư Nâm** (1/1); riêng khu du lịch **Kỳ Co** khuyến cáo du khách **không tắm biển** vì sóng lớn.",
+      "ai_prompt": "scenic turquoise beach bay with dramatic waves and coastal cliffs in Ky Co Quy Nhon Vietnam, festive year-end atmosphere",
+      "image_credit": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/du-lich-gia-lai-ron-rang-don-nam-moi-post609978.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-12-27T05:09:08+07:00",
+      "from_user": false
+    },
+    {
+      "category": "khu-vuc",
+      "text": "Kỳ thủ quê **Quy Nhơn** **Vũ Quốc Đạt** thắng ngược đương kim vô địch châu Á sau **51 nước đi**, trở thành đại diện duy nhất của Việt Nam vào bán kết **Cúp Phương Trang 2026**.",
+      "ai_prompt": "Chinese chess Xiangqi wooden board and pieces during an intense tournament match in a bright hall, shallow depth of field",
+      "image_credit": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/cup-phuong-trang-2026-ky-thu-que-gia-lai-gianh-suat-ban-ket-duy-nhat-cua-viet-nam-post610031.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-12-27T08:41:44+07:00",
+      "from_user": false
+    },
+    {
+      "category": "tinh",
+      "text": "Tại **xã Đak Pơ (Gia Lai)**, sau khi cha mẹ mất sớm, anh cả **Nguyễn Ngọc Nhất Thương** nghỉ học làm thợ mộc hơn **10 năm** nuôi em trai tốt nghiệp **thủ khoa Học viện Kỹ thuật Quân sự**.",
+      "ai_prompt": "warm emotional scene of a traditional Vietnamese carpenter workshop with wood shavings and sunlight streaming through window",
+      "image_credit": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/cuu-hoc-sinh-gia-lai-vuot-nghich-canh-tot-nghiep-thu-khoa-hoc-vien-ky-thuat-quan-su-post609990.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-12-26T16:39:02+07:00",
+      "from_user": false
+    },
+    {
+      "category": "tinh",
+      "text": "Giá nông sản **Gia Lai** ngày **27/12**: cà phê nhân xô tiếp tục neo đỉnh **74.800 đồng/kg**; giá hồ tiêu nhích thêm **500 đồng/kg**, đạt **131.500 đồng/kg** (Lâm Đồng cao nhất 134.000 đồng/kg).",
+      "ai_prompt": "freshly harvested coffee beans and black peppercorns in woven bamboo baskets in Vietnam Central Highlands, sunlight",
+      "image_credit": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-nong-san-hom-nay-27-12-ca-phe-giu-dinh-ho-tieu-tang-len-134000-dongkg-post610030.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-12-27T08:30:00+07:00",
+      "from_user": false
+    }
+  ],
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "pin_comment": "Tối nay 22h ở IEC Residences Quy Nhơn có bắn pháo hoa đó cả nhà! Bà con có đi xem hay chuẩn bị kế hoạch gì cho Tết Dương lịch 2027 chưa? Bấm LƯU bài để tiện tra cứu thông tin vé bay Tết và mức đóng BHXH mới nhé!",
+  "caption": {
+    "tiktok": "Thực hư tin đồn hãng taxi điện mini thanh lý 400 xe ở Quy Nhơn & tối nay 22h có bắn pháo hoa ở đâu? Lướt xem 12 tin nóng Quy Nhơn – Gia Lai 24h qua (tối 27/12/2026):\n1. Let's Go Taxi lên tiếng bác bỏ tin đồn thanh lý 400 xe điện, xác nhận đổi mới 50 xe tại Quy Nhơn (Tạp chí Tri thức)\n2. Công an xã Tuy Phước Đông làm việc công dân chia sẻ tin xuyên tạc về hiến tạng, cảnh báo phạt 10–20 triệu (Công an tỉnh Gia Lai)\n3. Thử nghiệm nhận diện khuôn mặt khi thi bằng lái tại phường Quy Nhơn Bắc từ 27/12 (Báo Gia Lai)\n4. Cảnh báo thủ đoạn giả danh công an, BHXH dụ cài app VNeID giả lấy tiền tài khoản (Công an tỉnh Gia Lai)\n5. Tối nay 27/12: Hội chợ ẩm thực & bắn pháo hoa lúc 22h tại IEC Residences Quy Nhơn (Báo Gia Lai)\n6. Vé máy bay Tết TP.HCM – Quy Nhơn 23–28 tháng Chạp đã đặt kín 92%–97,49% (VietnamPlus)\n7. Siết quản lý UAV/flycam quanh Sân bay Phù Cát và Sân bay Pleiku (Báo Gia Lai)\n8. Từ 1/1/2027, mức đóng BHXH tự nguyện tối thiểu tại Gia Lai tăng lên 484.000đ/tháng (Báo Gia Lai)\n9. Du lịch Quy Nhơn – Gia Lai đón năm mới 2027, Kỳ Co khuyến cáo không tắm biển vì sóng lớn (Báo Gia Lai)\n10. Kỳ thủ Quy Nhơn Vũ Quốc Đạt vào bán kết Cúp Phương Trang 2026 (Báo Gia Lai)\n11. Xúc động anh cả xã Đak Pơ làm thợ mộc hơn 10 năm nuôi em thành thủ khoa Học viện Kỹ thuật Quân sự (Báo Gia Lai)\n12. Giá nông sản Gia Lai 27/12: Cà phê 74.800đ/kg, hồ tiêu lên 131.500đ/kg (Báo Gia Lai)\n#quynhon #tinquynhon #gialai #binhdinh #tintuc #quynhon24hqua",
+    "youtube": "Thực hư tin đồn taxi điện mini thanh lý 400 xe ở Quy Nhơn? Điểm tin tối 27/12/2026 tại Quy Nhơn – Gia Lai: Let's Go Taxi đính chính đổi mới 50 xe; thử nghiệm nhận diện khuôn mặt thi bằng lái ở Quy Nhơn Bắc; tối nay 22h bắn pháo hoa tại IEC Residences Quy Nhơn; cảnh báo lừa đảo app VNeID giả; vé bay Tết TP.HCM – Quy Nhơn kín tới 97,49%; kỳ thủ Quy Nhơn Vũ Quốc Đạt vào bán kết Cúp Phương Trang 2026.\nNguồn: Báo Gia Lai, Công an tỉnh Gia Lai, Tạp chí Tri thức, VietnamPlus.\n#quynhon #tinquynhon #gialai #binhdinh #tintuc #quynhon24hqua",
+    "facebook": "Thực hư tin đồn hãng taxi điện mini thanh lý 400 xe ở Quy Nhơn & lịch bắn pháo hoa lúc 22h tối nay tại Quy Nhơn Bắc! Điểm nhanh 12 tin nóng Quy Nhơn – Gia Lai tối 27/12/2026:\n\n1. Let's Go Taxi lên tiếng bác bỏ tin đồn thanh lý 400 xe điện, xác nhận chỉ thanh lý 50 xe tại Quy Nhơn theo kế hoạch đổi mới dòng 4 cửa (Nguồn: Tạp chí Tri thức)\n2. Công an xã Tuy Phước Đông mời làm việc 1 công dân tương tác tin xuyên tạc về hiến tạng trẻ em, cảnh báo mức phạt 10–20 triệu đồng (Nguồn: Công an tỉnh Gia Lai)\n3. Ngày 27/12, CSGT Gia Lai thử nghiệm nhận diện khuôn mặt thi bằng lái tại phường Quy Nhơn Bắc, dự kiến áp dụng từ 1/1/2027 (Nguồn: Báo Gia Lai)\n4. Cảnh báo thủ đoạn giả danh công an, BHXH dọa dừng lương hưu để dụ cài app VNeID giả (Nguồn: Công an tỉnh Gia Lai)\n5. Tối nay 27/12: Sôi động hội chợ ẩm thực và bắn pháo hoa lúc 22h tại IEC Residences Quy Nhơn (Nguồn: Báo Gia Lai)\n6. Chặng bay Tết TP.HCM – Quy Nhơn từ 23–28 tháng Chạp đã kín 92%–97,49%, chiều về mùng 4–10 Tết kín trên 90% (Nguồn: VietnamPlus)\n7. UBND tỉnh Gia Lai yêu cầu siết chặt quản lý UAV/flycam quanh Sân bay Phù Cát và Pleiku (Nguồn: Báo Gia Lai)\n8. Từ 1/1/2027, mức đóng BHXH tự nguyện tối thiểu tăng lên 484.000đ/tháng, Gia Lai hỗ trợ tối đa 387.200đ/tháng (Nguồn: Báo Gia Lai)\n9. Du lịch Quy Nhơn – Gia Lai rộn ràng đón Tết Dương lịch 2027, khu du lịch Kỳ Co khuyến cáo không tắm biển vì sóng lớn (Nguồn: Báo Gia Lai)\n10. Kỳ thủ quê Quy Nhơn Vũ Quốc Đạt trở thành đại diện duy nhất của Việt Nam vào bán kết Cúp Phương Trang 2026 (Nguồn: Báo Gia Lai)\n11. Câu chuyện xúc động tại xã Đak Pơ: Anh cả nghỉ học làm thợ mộc hơn 10 năm nuôi em trai tốt nghiệp thủ khoa Học viện Kỹ thuật Quân sự (Nguồn: Báo Gia Lai)\n12. Giá nông sản Gia Lai 27/12: Cà phê neo 74.800đ/kg, hồ tiêu tăng lên 131.500đ/kg (Nguồn: Báo Gia Lai)\n\nTối nay 22h ở IEC Residences Quy Nhơn có bắn pháo hoa đó cả nhà! Bà con có đi xem hay chuẩn bị kế hoạch gì cho Tết Dương lịch 2027 chưa? Bấm LƯU bài để tiện tra cứu thông tin vé bay Tết và mức đóng BHXH mới nhé!\n#quynhon #tinquynhon #gialai #binhdinh #tintuc #quynhon24hqua"
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ],
+  "needs_review": []
+}
