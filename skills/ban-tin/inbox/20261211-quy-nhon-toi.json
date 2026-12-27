@@ -1,0 +1,149 @@
+{
+  "type": "digest",
+  "brand": [
+    "QUY NHƠN",
+    "24H QUA"
+  ],
+  "output": "anh",
+  "date": "2026-12-11",
+  "session": "toi",
+  "region": "Quy Nhơn",
+  "province": "Gia Lai",
+  "title": "Điểm tin chiều 11/12: Ra ngăn trộm chó bị đánh; 139 nhà ảnh hưởng vì xe chở vật liệu cao tốc",
+  "tiktok_title": "Chiều 11/12: Ra ngăn trộm chó bị đánh, 2 nghi can bị giữ",
+  "cover": {
+    "title": "CHIỀU 11/12: NGĂN TRỘM CHÓ, BỊ ĐÁNH",
+    "subtitle": "Chiều Thứ Sáu, 11/12/2026",
+    "teaser": "139 nhà ở Bình An bị gì?"
+  },
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "outro_sub": "Nhà bạn có tin? Nhắn kênh, kênh đưa!",
+  "pin_comment": "Ra đường hay giữ xe ban đêm bà con nhớ khoá cẩn thận, gặp kẻ trộm thì ưu tiên an toàn bản thân và báo công an ngay nhé. Bấm LƯU bài để tiện theo dõi tin hạ tầng, quy hoạch ạ.",
+  "caption": {
+    "tiktok": "Điểm tin chiều 11/12: ra ngăn trộm chó bị đánh, 2 nghi can bị giữ khẩn cấp; triệt phá nhóm thiếu niên trộm xe máy; 139 nhà ở Bình An bị ảnh hưởng do xe chở vật liệu cao tốc; khoan hầm Mang Yang. Nguồn: Báo Gia Lai, Báo Mới.",
+    "youtube": "Điểm tin chiều 11/12: ra ngăn trộm chó bị đánh, 2 nghi can bị giữ khẩn cấp; triệt phá nhóm thiếu niên trộm xe máy; 139 nhà ở Bình An bị ảnh hưởng do xe chở vật liệu cao tốc; khoan hầm Mang Yang. Nguồn: Báo Gia Lai, Báo Mới.",
+    "facebook": "Điểm tin chiều 11/12: ra ngăn trộm chó bị đánh, 2 nghi can bị giữ khẩn cấp; triệt phá nhóm thiếu niên trộm xe máy; 139 nhà ở Bình An bị ảnh hưởng do xe chở vật liệu cao tốc; khoan hầm Mang Yang. Nguồn: Báo Gia Lai, Báo Mới. Ra đường hay giữ xe ban đêm bà con nhớ khoá cẩn thận, gặp kẻ trộm thì ưu tiên an toàn bản thân và báo công an ngay nhé. Bấm LƯU bài để tiện theo dõi tin hạ tầng, quy hoạch ạ."
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ],
+  "items": [
+    {
+      "label": "An ninh • Trộm chó",
+      "category": "khu-vuc",
+      "text": "Ra ngăn **trộm chó**, ông T. (phường Hoài Nhơn) bị đánh vào đầu. Công an tỉnh đã giữ khẩn cấp **N.C.T. (SN 2002)** và **P.T.T. (SN 1988)** để điều tra tội cướp tài sản.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-bat-giu-2-doi-tuong-de-dieu-tra-xu-ly-hanh-vi-cuop-tai-san-post607443.html",
+      "published": "2026-12-11T14:46:47+07:00",
+      "ai_prompt": "Quiet Vietnamese village road at night lit by a single street lamp, no people",
+      "image": "ai:Quiet Vietnamese village road at night lit by a single street lamp, no people"
+    },
+    {
+      "label": "Pháp luật • Trộm xe",
+      "category": "khu-vuc",
+      "text": "Công an triệt phá nhóm **5 thiếu niên (sinh 2009-2012)** từ khu vực Quy Nhơn lên phía Pleiku trộm **4 xe máy** trong đêm. Cả 4 xe đã được thu giữ để trả người mất.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-bat-giu-nhom-doi-tuong-trom-cap-hang-loat-xe-may-post607424.html",
+      "published": "2026-12-11T09:29:25+07:00",
+      "ai_prompt": "Row of parked motorbikes in front of a rural house at night, no people, no license plate text",
+      "image": "ai:Row of parked motorbikes in front of a rural house at night, no people, no license plate text"
+    },
+    {
+      "label": "Trật tự • Hành hung",
+      "category": "tinh",
+      "text": "Vì chị L. không chịu đi hát karaoke cùng, **D.X.T. (SN 1990)** đánh chị và anh tài xế taxi đến can ngăn ở phường **Diên Hồng**. Công an đang lập hồ sơ xử lý.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/xu-ly-doi-tuong-hanh-hung-phu-nu-vi-bi-tu-choi-di-hat-karaoke-post607538.html",
+      "published": "2026-12-11T13:46:09+07:00",
+      "ai_prompt": "Empty city street at night with neon light reflections and a parked taxi, no people, no readable text",
+      "image": "ai:Empty city street at night with neon light reflections and a parked taxi, no people, no readable text"
+    },
+    {
+      "label": "Dân sinh • Nhà nứt",
+      "category": "khu-vuc",
+      "text": "Xe chở vật liệu làm cao tốc qua **ĐH26, xã Bình An** gây bụi, đường hư. Giám định có **139 căn nhà** bị ảnh hưởng, thiệt hại hơn **632 triệu đồng**. Xã đã yêu cầu khắc phục.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/nguoi-dan-kho-so-vi-bui-bam-nha-cua-nut-ne-doc-tuyen-van-chuyen-vat-lieu-lam-cao-toc-c56729545.epi",
+      "published": "2026-12-11T11:46:00+07:00",
+      "ai_prompt": "Dusty rural road with potholes and a dump truck, small houses beside, no people"
+    },
+    {
+      "label": "Sạt lở • Núi Một",
+      "category": "khu-vuc",
+      "text": "HĐND tỉnh đồng ý chuyển đổi **1,02 ha rừng** để làm công trình chống **sạt lở núi Một** (phường Quy Nhơn), quy mô gần **6,9 ha**, bảo vệ dân sống dưới chân núi.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/gia-lai-chuyen-doi-hon-1ha-rung-de-xu-ly-sat-lo-nui-mot-c56726669.epi",
+      "published": "2026-12-11T01:06:00+07:00",
+      "ai_prompt": "Steep green hillside with a landslide scar above city houses, no people"
+    },
+    {
+      "label": "Cao tốc • Khoan hầm",
+      "category": "khu-vuc",
+      "text": "Sáng **10/12**, mũi khoan đầu tiên của **hầm Mang Yang** dài khoảng **3 km** trên cao tốc Quy Nhơn - Pleiku đã khởi động. Dự kiến thông 2 ống hầm ngày **30/4/2028**.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/can-canh-mui-khoan-dau-tien-ham-duong-bo-cao-toc-quy-nhon-pleiku-c56725426.epi",
+      "published": "2026-12-10T20:47:00+07:00",
+      "ai_prompt": "Tunnel drilling machine at a mountain tunnel entrance, no people"
+    },
+    {
+      "label": "Du lịch • 2027",
+      "category": "khu-vuc",
+      "text": "Năm **2027**, tỉnh phấn đấu đón chuyến bay charter quốc tế đến **Phù Cát** với ít nhất **500.000 lượt khách**, tổ chức tối thiểu **3 đại nhạc hội** lớn.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/ky-hop-thu-7-hdnd-tinh-gia-lai-thong-qua-49-nghi-quyet-quan-trong-post607495.html",
+      "published": "2026-12-10T19:24:32+07:00",
+      "ai_prompt": "Passenger airplane on the runway of a small coastal airport at sunset, no people, no logos",
+      "image": "ai:Passenger airplane on the runway of a small coastal airport at sunset, no people, no logos"
+    },
+    {
+      "label": "Quy hoạch • 28 đô thị",
+      "category": "khu-vuc",
+      "text": "Gia Lai định hướng đến **2030** có **28 đô thị**. **Quy Nhơn, Pleiku, Hoài Nhơn, An Khê** là đô thị loại II, Quy Nhơn làm trung tâm của tỉnh.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/gia-lai-dinh-huong-phat-trien-28-do-thi-den-nam-2030-c56727135.epi",
+      "published": "2026-12-11T07:16:00+07:00",
+      "ai_prompt": "Aerial view of a coastal city in central Vietnam with blue sea, daytime"
+    },
+    {
+      "label": "Ruộng đồng • Lỡ vụ",
+      "category": "khu-vuc",
+      "text": "Ruộng trả lại sau khi làm đường ven biển **Cát Tiến - Diêm Vân** còn lẫn đá, hố sâu, dân **Tuy Phước Đông** lo lỡ vụ. Chủ đầu tư và địa phương đang phối hợp khắc phục.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/nhan-ruong-hoan-tra-nong-dan-van-lo-lo-vu-post607511.html",
+      "published": "2026-12-11T13:12:08+07:00",
+      "ai_prompt": "Muddy rice field with stones and uneven ground, no people"
+    },
+    {
+      "label": "Hỗ trợ • Bằng lái",
+      "category": "tinh",
+      "text": "Hộ nghèo, cận nghèo, đồng bào dân tộc thiểu số được học và thi bằng lái xe máy **miễn phí**. Người không biết chữ được kiểm tra lý thuyết bằng **hỏi - đáp**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/giay-phep-lai-xe-yeu-thuong-den-voi-nguoi-dan-vung-kho-gia-lai-post607481.html",
+      "published": "2026-12-11T13:43:55+07:00",
+      "ai_prompt": "Motorbike driving practice yard with painted figure-eight track, no people"
+    },
+    {
+      "label": "Nghĩa cử • Hiến máu",
+      "category": "khu-vuc",
+      "text": "Sáng **11/12**, hơn **250 người** ở Trường Cao đẳng Kỹ thuật Công nghệ Quy Nhơn đi hiến máu, tiếp nhận được **217 đơn vị máu** cho cấp cứu và điều trị.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/tren-250-can-bo-giao-vien-sinh-vien-truong-cao-dang-ky-thuat-cong-nghe-quy-nhon-hien-mau-tinh-nguyen-post607548.html",
+      "published": "2026-12-11T15:26:53+07:00",
+      "ai_prompt": "Blood donation bags and a heart symbol on a clean table, no people"
+    },
+    {
+      "label": "Thể thao • Cờ vua",
+      "category": "tinh",
+      "text": "Kỳ thủ nhí **11 tuổi** Hoàng Tấn Vinh (phường Pleiku) giành **1 HCB, 1 HCĐ** đồng đội cờ vua tại Đại hội Thể thao toàn quốc, thi đấu cho đoàn Quân đội.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/nam-sinh-gia-lai-gianh-2-huy-chuong-co-vua-tai-dai-hoi-the-thao-toan-quoc-lan-thu-x-post607533.html",
+      "published": "2026-12-11T10:36:01+07:00",
+      "ai_prompt": "Chessboard with pieces and two medals, no people"
+    }
+  ]
+}

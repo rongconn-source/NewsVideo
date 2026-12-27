@@ -1,0 +1,148 @@
+{
+  "type": "digest",
+  "brand": [
+    "QUY NHƠN",
+    "24H QUA"
+  ],
+  "output": "anh",
+  "date": "2026-12-14",
+  "session": "trua",
+  "region": "Quy Nhơn",
+  "province": "Gia Lai",
+  "title": "Điểm tin trưa 14/12: Học sinh thành mục tiêu lấy điện thoại; HAGL và Quy Nhơn United cùng thua",
+  "tiktok_title": "Trưa 14/12: 2 vụ học sinh bị lấy điện thoại, phụ huynh lưu ý",
+  "cover": {
+    "title": "TRƯA 14/12: HỌC SINH BỊ NHẮM LẤY ĐIỆN THOẠI",
+    "subtitle": "Trưa Thứ Hai, 14/12/2026",
+    "teaser": "Cao tốc Hoài Nhơn bị ai tháo rào?"
+  },
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "outro_sub": "Nhà bạn có tin? Nhắn kênh, kênh đưa!",
+  "pin_comment": "Phụ huynh dặn con không để điện thoại ở túi ngoài ba lô và cẩn thận khi người khác hỏi mượn máy nhé. Bà con đừng tháo rào cao tốc ạ, rất nguy hiểm. Bấm LƯU bài để tiện theo dõi ạ.",
+  "caption": {
+    "tiktok": "Điểm tin trưa 14/12: học sinh bị giật, bị lừa lấy điện thoại; HAGL và Quy Nhơn United cùng thua; khởi tố 7 người liên quan ma túy ở Ia Lâu; rào chắn cao tốc ở Hoài Nhơn bị tháo; bánh mì an toàn sẽ có mã QR. Nguồn: Báo Gia Lai, Báo Mới.",
+    "youtube": "Điểm tin trưa 14/12: học sinh bị giật, bị lừa lấy điện thoại; HAGL và Quy Nhơn United cùng thua; khởi tố 7 người liên quan ma túy ở Ia Lâu; rào chắn cao tốc ở Hoài Nhơn bị tháo; bánh mì an toàn sẽ có mã QR. Nguồn: Báo Gia Lai, Báo Mới.",
+    "facebook": "Điểm tin trưa 14/12: học sinh bị giật, bị lừa lấy điện thoại; HAGL và Quy Nhơn United cùng thua; khởi tố 7 người liên quan ma túy ở Ia Lâu; rào chắn cao tốc ở Hoài Nhơn bị tháo; bánh mì an toàn sẽ có mã QR. Nguồn: Báo Gia Lai, Báo Mới. Phụ huynh dặn con không để điện thoại ở túi ngoài ba lô và cẩn thận khi người khác hỏi mượn máy nhé. Bà con đừng tháo rào cao tốc ạ, rất nguy hiểm. Bấm LƯU bài để tiện theo dõi ạ."
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ],
+  "items": [
+    {
+      "label": "Cảnh báo • Học sinh",
+      "category": "khu-vuc",
+      "text": "**2 vụ** trong 2 tối liền: nữ sinh ở **Phù Cát** bị giật điện thoại; một học sinh ở **Tuy Phước** bị 2 bạn lớp 10 giả mượn máy rồi lấy bán. Công an đã làm rõ cả hai.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/khong-de-hoc-sinh-tro-thanh-muc-tieu-cua-toi-pham-c56749271.epi",
+      "published": "2026-12-14T09:05:00+07:00",
+      "ai_prompt": "Smartphone in the side pocket of a school backpack on an electric bicycle, quiet village road at dusk, no people",
+      "image": "ai:Smartphone in the side pocket of a school backpack on an electric bicycle, quiet village road at dusk, no people"
+    },
+    {
+      "label": "Bóng đá • Tối qua",
+      "category": "khu-vuc",
+      "text": "Tối **13/12**, **HAGL** thua Công An Hà Nội **1-3** trên sân Hàng Đẫy. **Quy Nhơn United** dẫn trước nhưng thua ngược Công an Nhân dân **1-2**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/ket-qua-lich-thi-dau-bong-da-ngay-14-12-hagl-that-thu-u17-italia-vo-dich-world-cup-mu-trang-tay-post607745.html",
+      "published": "2026-12-14T07:30:31+07:00",
+      "ai_prompt": "A round black and white soccer ball on the grass next to a goal net under stadium lights, no people, no text",
+      "image": "ai:A round black and white soccer ball on the grass next to a goal net under stadium lights, no people, no text"
+    },
+    {
+      "label": "Pháp luật • Ma túy",
+      "category": "tinh",
+      "text": "Công an khởi tố **7 người** ở xã **Ia Lâu** về mua bán, tổ chức sử dụng **ma túy**; nhóm bị phát hiện đầu tiên khi đang tụ tập sử dụng ma túy đá tại nhà ngày **27/11**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/khoi-to-7-doi-tuong-mua-ban-to-chuc-su-dung-trai-phep-chat-ma-tuy-o-xa-ia-lau-post607758.html",
+      "published": "2026-12-14T10:12:04+07:00",
+      "ai_prompt": "Police tape across the gate of a rural house at night, no people, no readable text",
+      "image": "ai:Police tape across the gate of a rural house at night, no people, no readable text"
+    },
+    {
+      "label": "Cao tốc • Rào chắn",
+      "category": "khu-vuc",
+      "text": "Nhiều người tự ý **tháo rào chắn cao tốc** đoạn qua **Hoài Nhơn** để vào trồng trọt, chăn thả gia súc. Đơn vị quản lý đề nghị địa phương ngăn chặn vì rất nguy hiểm.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/ngan-chan-tinh-trang-thao-do-rao-chan-bao-ve-cao-toc-qua-khu-vuc-hoai-nhon-post607730.html",
+      "published": "2026-12-14T05:00:19+07:00",
+      "ai_prompt": "Highway guard fence with a broken gap beside rural fields, no people"
+    },
+    {
+      "label": "Ăn uống • Mã QR",
+      "category": "khu-vuc",
+      "text": "Năm **2027**, thêm ít nhất **50** tiệm **“Bánh mì an toàn”**, được cấp **mã QR** để khách tra cứu. Cơ sở không khắc phục lỗi sẽ bị dừng mã.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-nhan-rong-mo-hinh-banh-mi-an-toan-trong-nam-2027-post607706.html",
+      "published": "2026-12-14T05:13:06+07:00",
+      "ai_prompt": "Vietnamese baguette sandwiches on a clean street cart counter, no people, no text"
+    },
+    {
+      "label": "Y tế • Thiếu người",
+      "category": "tinh",
+      "text": "Trạm y tế toàn tỉnh còn thiếu **389 người** (tính đến 1/9). Tỉnh có chính sách thu hút, ưu đãi **bác sĩ, dược sĩ**, gần 6 tháng qua đã giải quyết được một phần.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-tao-suc-hut-giu-chan-nguoi-thay-thuoc-post607589.html",
+      "published": "2026-12-14T05:27:03+07:00",
+      "ai_prompt": "Small rural health station room with a stethoscope on the desk, no people"
+    },
+    {
+      "label": "Tái định cư • Ia Hiao",
+      "category": "tinh",
+      "text": "Vùng ngập **Ia Hiao**: đã xong **68 căn nhà** ở khu tái định cư, bộ đội đang giúp dân dựng nhà, phấn đấu đưa **105 hộ** đến ở trước **Tết Dương lịch 2027**.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/tiep-suc-nguoi-dan-vung-bien-an-cu-c56749371.epi",
+      "published": "2026-12-14T09:26:36+07:00",
+      "ai_prompt": "Newly built small houses in a resettlement area in the highlands, no people"
+    },
+    {
+      "label": "An sinh • Khuyết tật",
+      "category": "tinh",
+      "text": "Giai đoạn **2026-2030**, khoảng **1.500** trẻ em và người khuyết tật được phẫu thuật chỉnh hình, phục hồi chức năng và cấp **dụng cụ trợ giúp**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-trien-khai-chuong-trinh-tro-giup-nguoi-khuyet-tat-giai-doan-2026-2030-post607574.html",
+      "published": "2026-12-14T07:39:20+07:00",
+      "ai_prompt": "Wheelchair and crutches in a bright rehabilitation room, no people"
+    },
+    {
+      "label": "Giấy tờ • Về xã",
+      "category": "tinh",
+      "text": "Gia Lai sắp lập **“Tổ hỗ trợ liên xã”**: công chức tỉnh luân phiên xuống xã còn khó khăn, **cầm tay chỉ việc** khi xử lý hồ sơ cho dân.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-xuc-tien-thanh-lap-to-ho-tro-lien-xa-post607718.html",
+      "published": "2026-12-14T05:07:20+07:00",
+      "ai_prompt": "Stack of document folders and a computer on a commune office desk, no people, no readable text"
+    },
+    {
+      "label": "Người trẻ • Làm đường",
+      "category": "tinh",
+      "text": "Nữ bí thư 9X **Ksor H’Kuet** (xã Phú Thiện) vận động mỗi hộ góp **50.000 đồng**, sửa được gần **400 m** đường lầy lội trong thôn.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/nhung-nu-bi-thu-chi-bo-tre-o-phu-thien-post607507.html",
+      "published": "2026-12-14T07:40:01+07:00",
+      "ai_prompt": "Newly repaired gravel village road in the Central Highlands, no people"
+    },
+    {
+      "label": "Văn hóa • Ya Hội",
+      "category": "tinh",
+      "text": "Xã **Ya Hội** ra mắt **5 đội văn nghệ** ở thôn, làng với **170 thành viên**, truyền dạy dân ca, dân vũ, cồng chiêng cho lớp trẻ.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/ya-hoi-thanh-lap-5-doi-van-nghe-o-cac-thon-lang-post607705.html",
+      "published": "2026-12-13T13:31:06+07:00",
+      "ai_prompt": "Bronze gongs arranged in a highland communal house, no people"
+    },
+    {
+      "label": "Thể thao • Pickleball",
+      "category": "khu-vuc",
+      "text": "Ngày **13/12**, **126 vận động viên** khu vực Quy Nhơn tranh cúp pickleball **Winner Open 2026**. Giải cao nhất trị giá **12 triệu đồng**.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/be-mac-giai-pickleball-tranh-cup-winner-open-nam-2026-c56748218.epi",
+      "published": "2026-12-14T06:31:00+07:00",
+      "ai_prompt": "Pickleball paddles and balls on an outdoor court, no people"
+    }
+  ]
+}

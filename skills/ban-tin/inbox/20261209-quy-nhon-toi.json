@@ -1,0 +1,147 @@
+{
+  "type": "digest",
+  "brand": [
+    "QUY NHƠN",
+    "24H QUA"
+  ],
+  "output": "anh",
+  "date": "2026-12-09",
+  "session": "toi",
+  "region": "Quy Nhơn",
+  "province": "Gia Lai",
+  "title": "Điểm tin tối 9/12: Chuyển nhầm 1 tỷ đồng nhận lại sau 24 giờ; ISOM APEC 2027 bế mạc tại Gia Lai",
+  "tiktok_title": "Tối 9/12: Chuyển nhầm 1 tỷ, nhận lại sau chưa đầy 24 giờ",
+  "cover": {
+    "title": "TỐI 9/12: CHUYỂN NHẦM 1 TỶ ĐỒNG",
+    "subtitle": "Tối Thứ Tư, 9/12/2026",
+    "teaser": "Nhận lại tiền bằng cách nào?"
+  },
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "outro_sub": "Nhà bạn có tin? Nhắn kênh, kênh đưa!",
+  "pin_comment": "Chuyển khoản xong bà con nhớ soát lại tên và số tài khoản người nhận nhé, lỡ chuyển nhầm thì báo ngân hàng và công an ngay ạ. Bấm LƯU bài để tiện tra cứu ạ.",
+  "caption": {
+    "tiktok": "Điểm tin tối 9/12: chuyển nhầm 1 tỷ đồng nhận lại sau chưa đầy 24 giờ ở Quy Nhơn Nam, ISOM APEC 2027 bế mạc, 71 hộ Đồng Mít vẫn chờ nơi ở an toàn, Gia Lai ký đầu tư hơn 300 dự án. Nguồn: Báo Gia Lai, Báo Mới, VTC News, VnExpress.",
+    "youtube": "Điểm tin tối 9/12: chuyển nhầm 1 tỷ đồng nhận lại sau chưa đầy 24 giờ ở Quy Nhơn Nam, ISOM APEC 2027 bế mạc, 71 hộ Đồng Mít vẫn chờ nơi ở an toàn, Gia Lai ký đầu tư hơn 300 dự án. Nguồn: Báo Gia Lai, Báo Mới, VTC News, VnExpress.",
+    "facebook": "Điểm tin tối 9/12: chuyển nhầm 1 tỷ đồng nhận lại sau chưa đầy 24 giờ ở Quy Nhơn Nam, ISOM APEC 2027 bế mạc, 71 hộ Đồng Mít vẫn chờ nơi ở an toàn, Gia Lai ký đầu tư hơn 300 dự án. Nguồn: Báo Gia Lai, Báo Mới, VTC News, VnExpress. Chuyển khoản xong bà con nhớ soát lại tên và số tài khoản người nhận nhé, lỡ chuyển nhầm thì báo ngân hàng và công an ngay ạ. Bấm LƯU bài để tiện tra cứu ạ."
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ],
+  "items": [
+    {
+      "label": "Cần lưu • Chuyển nhầm",
+      "category": "khu-vuc",
+      "text": "Chuyển nhầm **3 lần, tổng 1 tỷ đồng** trên app ngân hàng, một người dân **phường Quy Nhơn Nam** trình báo công an và nhận lại đủ tiền sau **chưa đầy 24 giờ**. Chuyển khoản nhớ kiểm tra kỹ tên người nhận.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/cong-an-phuong-quy-nhon-nam-ho-tro-nguoi-dan-nhan-lai-1-ty-dong-chuyen-nham-post607348.html",
+      "published": "2026-12-09T13:45:47+07:00",
+      "ai_prompt": "Smartphone showing a banking app with a checkmark on a table, no people, no readable text",
+      "image": "ai:Smartphone showing a banking app with a checkmark on a table, no people, no readable text"
+    },
+    {
+      "label": "APEC • Bế mạc ISOM",
+      "category": "khu-vuc",
+      "text": "Hội nghị **ISOM APEC 2027** kết thúc tại Gia Lai sau **3 ngày (7-9/12)**, gần **400 đại biểu** dự, các thành viên đồng thuận cao với chủ đề và **3 ưu tiên** do Việt Nam đề xuất.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/isom-apec-2027-dat-nhieu-ket-qua-quan-trong-tao-da-cho-nam-apec-viet-nam-c56713621.epi",
+      "published": "2026-12-09T16:34:00+07:00",
+      "ai_prompt": "International conference hall with flags of many countries, no people"
+    },
+    {
+      "label": "Sạt lở • Đồng Mít",
+      "category": "khu-vuc",
+      "text": "**71 hộ, 255 người** làng Đồng Mít (**xã An Vinh**) vẫn ở nhà sơ tán vì nứt núi. Tỉnh kiến nghị Trung ương hỗ trợ **130 tỷ đồng** để bố trí tái định cư khẩn cấp.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/som-bo-tri-on-dinh-dan-cu-vung-sat-lo-dong-mit-post607333.html",
+      "published": "2026-12-09T13:54:26+07:00",
+      "ai_prompt": "Hillside with a long crack and a small village at the foot in central Vietnam, no people"
+    },
+    {
+      "label": "Kinh tế • HĐND",
+      "category": "khu-vuc",
+      "text": "Kỳ họp thứ 7 HĐND tỉnh khai mạc **9/12** (họp đến **10/12**). Năm **2027**, Gia Lai đặt mục tiêu tăng trưởng từ **10% trở lên**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/nam-2027-gia-lai-dat-muc-tieu-tang-truong-tu-10-tro-len-post607340.html",
+      "published": "2026-12-09T13:48:48+07:00",
+      "ai_prompt": "Council meeting hall with microphones and name plates, no people"
+    },
+    {
+      "label": "Đầu tư • 436.000 tỷ",
+      "category": "khu-vuc",
+      "text": "Chiều **8/12**, Gia Lai trao quyết định, chứng nhận và ghi nhớ đầu tư cho hơn **300 dự án**, tổng vốn dự kiến **436.000 tỷ đồng** (khoảng **16,8 tỷ USD**).",
+      "source_name": "VTC News",
+      "source": "https://vtcnews.vn/hon-300-du-an-rot-436-000-ty-dong-vao-gia-lai-dip-cuoi-nam-ar1056243.html",
+      "published": "2026-12-08T22:45:00+07:00",
+      "ai_prompt": "Aerial view of a developing coastal city with cranes, no people"
+    },
+    {
+      "label": "Túi tiền • Cà phê giảm",
+      "category": "tinh",
+      "text": "Sáng **9/12**, cà phê Gia Lai giảm **2.000 đồng/kg**, còn **71.600 đồng/kg**; hồ tiêu tăng **2.000-2.500 đồng/kg**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-nong-san-hom-nay-9-12-ca-phe-dong-loat-mat-2000-dongkg-ho-tieu-bat-tang-manh-post607321.html",
+      "published": "2026-12-09T08:30:00+07:00",
+      "ai_prompt": "Roasted coffee beans and black peppercorns in woven baskets, no people"
+    },
+    {
+      "label": "Nhân ái • Tết người nghèo",
+      "category": "tinh",
+      "text": "Gia Lai còn **11.923 hộ nghèo** và **34.489 hộ cận nghèo**. Hội Chữ thập đỏ kêu gọi ủng hộ **Tết Nhân ái**, nhận đóng góp **đến hết 30/1/2027**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/hoi-chu-thap-do-gia-lai-keu-goi-chung-tay-cham-lo-tet-cho-nguoi-ngheo-post607322.html",
+      "published": "2026-12-09T10:52:38+07:00",
+      "ai_prompt": "Gift boxes and red envelopes for Lunar New Year charity on a table, no people"
+    },
+    {
+      "label": "Y tế • Tim mạch",
+      "category": "tinh",
+      "text": "Hơn **100 bác sĩ** Gia Lai được Viện Tim mạch (Bạch Mai) tập huấn **9-10/12** về sàng lọc, điều trị **tăng huyết áp, rối loạn lipid máu**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-hon-100-bac-si-tap-huan-nang-cao-nang-luc-dieu-tri-benh-tim-mach-post607359.html",
+      "published": "2026-12-09T13:58:35+07:00",
+      "ai_prompt": "Stethoscope and blood pressure monitor on a desk, no people"
+    },
+    {
+      "label": "Tri ân • Liệt sĩ",
+      "category": "tinh",
+      "text": "Đội K52 quy tập thêm **1 hài cốt liệt sĩ** ở **xã Chơ Long**. Từ đầu **2025** đến nay, Gia Lai đã quy tập **185 hài cốt**, trong đó **36** ở Campuchia.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/quy-tap-them-1-hai-cot-liet-si-tai-xa-cho-long-post607353.html",
+      "published": "2026-12-09T13:45:58+07:00",
+      "ai_prompt": "Quiet war memorial with incense and flowers in Vietnam, no people"
+    },
+    {
+      "label": "Sáng tạo • Học sinh",
+      "category": "tinh",
+      "text": "**2 dự án** của học sinh Gia Lai đạt giải toàn quốc: giải **nhì** hệ thống cảnh báo nguy hiểm bằng wifi (**THCS Phú Hòa**) và giải **khuyến khích** dự đoán bệnh mắt bằng AI (**Lê Quý Đôn**).",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-co-2-du-an-dat-giai-cuoc-thi-sang-tao-thanh-thieu-nien-nhi-dong-toan-quoc-2026-post607295.html",
+      "published": "2026-12-09T04:43:17+07:00",
+      "ai_prompt": "Student science fair table with a laptop and electronic circuit boards, no people, no faces",
+      "image": "ai:Student science fair table with a laptop and electronic circuit boards, no people, no faces"
+    },
+    {
+      "label": "Văn hóa • Cồng chiêng",
+      "category": "tinh",
+      "text": "Làng **Krông Hra** (**xã Đak Pơ**) ra mắt Câu lạc bộ Cồng chiêng **30 thành viên**, để các nghệ nhân truyền dạy đánh cồng chiêng cho thế hệ trẻ.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/ra-mat-cau-lac-bo-cong-chieng-lang-krong-hra-post607290.html",
+      "published": "2026-12-09T04:51:01+07:00",
+      "ai_prompt": "Set of bronze gongs hanging in a stilt house in the Central Highlands, no people"
+    },
+    {
+      "label": "Bất động sản • Quy Nhơn",
+      "category": "khu-vuc",
+      "text": "VnExpress nhận định hạ tầng, du lịch tạo thêm dư địa cho nhà ở Quy Nhơn: sân bay **Phù Cát** có đường cất hạ cánh số 2 từ **29/10**; cao tốc Quy Nhơn - Pleiku dài **125 km**.",
+      "source_name": "VnExpress",
+      "source": "https://vnexpress.net/ha-tang-du-lich-tao-du-dia-cho-thi-truong-dia-oc-quy-nhon-5153833.html",
+      "published": "2026-12-09T09:00:00+07:00",
+      "ai_prompt": "Modern apartment buildings along a beach in Quy Nhon, aerial view, no people"
+    }
+  ]
+}

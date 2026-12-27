@@ -1,0 +1,147 @@
+{
+  "type": "digest",
+  "brand": [
+    "QUY NHƠN",
+    "24H QUA"
+  ],
+  "output": "anh",
+  "date": "2026-12-13",
+  "session": "trua",
+  "region": "Quy Nhơn",
+  "province": "Gia Lai",
+  "title": "Điểm tin trưa 13/12: Cà phê Gia Lai xuống dưới 70.000 đồng; 900 võ sinh tụ hội ở Quy Nhơn",
+  "tiktok_title": "Trưa 13/12: Cà phê Gia Lai rớt còn 69.800 đồng/kg",
+  "cover": {
+    "title": "TRƯA 13/12: CÀ PHÊ XUỐNG DƯỚI 70.000",
+    "subtitle": "Trưa Chủ Nhật, 13/12/2026",
+    "teaser": "900 người làm gì ở quảng trường?"
+  },
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "outro_sub": "Nhà bạn có tin? Nhắn kênh, kênh đưa!",
+  "pin_comment": "Cà phê đang giảm, nhà bà con đã thu hoạch xong chưa ạ? Đi núi, đi rẫy một mình nhớ báo người nhà và mang theo điện thoại nhé. Bấm LƯU bài để tiện tra giá nông sản ạ.",
+  "caption": {
+    "tiktok": "Điểm tin trưa 13/12: cà phê Gia Lai giảm còn 69.800 đồng/kg, bộ đội xã đưa người gặp nạn xuống núi, 900 võ sinh tụ hội ở Quy Nhơn, THACO với các dự án nghìn tỷ, HAGL đá tối nay. Nguồn: Báo Gia Lai, Báo Mới.",
+    "youtube": "Điểm tin trưa 13/12: cà phê Gia Lai giảm còn 69.800 đồng/kg, bộ đội xã đưa người gặp nạn xuống núi, 900 võ sinh tụ hội ở Quy Nhơn, THACO với các dự án nghìn tỷ, HAGL đá tối nay. Nguồn: Báo Gia Lai, Báo Mới.",
+    "facebook": "Điểm tin trưa 13/12: cà phê Gia Lai giảm còn 69.800 đồng/kg, bộ đội xã đưa người gặp nạn xuống núi, 900 võ sinh tụ hội ở Quy Nhơn, THACO với các dự án nghìn tỷ, HAGL đá tối nay. Nguồn: Báo Gia Lai, Báo Mới. Cà phê đang giảm, nhà bà con đã thu hoạch xong chưa ạ? Đi núi, đi rẫy một mình nhớ báo người nhà và mang theo điện thoại nhé. Bấm LƯU bài để tiện tra giá nông sản ạ."
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ],
+  "items": [
+    {
+      "label": "Túi tiền • Cà phê",
+      "category": "tinh",
+      "text": "Sáng **13/12**, cà phê Gia Lai giảm thêm **1.000 đồng**, còn **69.800 đồng/kg**, xuống dưới mốc 70.000. Hồ tiêu giữ **129.000 đồng/kg**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-nong-san-hom-nay-13-12-ca-phe-tiep-tuc-mat-gia-ho-tieu-giu-moc-post607690.html",
+      "published": "2026-12-13T08:30:00+07:00",
+      "ai_prompt": "Macro close-up of red ripe coffee cherries on a green branch in sunlight, no bags, no text, no people",
+      "image": "ai:Macro close-up of red ripe coffee cherries on a green branch in sunlight, no bags, no text, no people"
+    },
+    {
+      "label": "Cứu hộ • Trên núi",
+      "category": "khu-vuc",
+      "text": "Một người dân gặp vấn đề sức khỏe trên **núi Lớn Chánh Giáo** (xã Phù Mỹ Đông), không tự xuống được. Bộ đội xã đã lên đưa xuống **an toàn** ngày **12/12**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/luc-luong-vu-trang-xa-phu-my-dong-dua-nguoi-gap-nan-xuong-nui-an-toan-post607654.html",
+      "published": "2026-12-13T10:08:22+07:00",
+      "ai_prompt": "Narrow rocky trail on a forested mountain slope in morning light, no people",
+      "image": "ai:Narrow rocky trail on a forested mountain slope in morning light, no people"
+    },
+    {
+      "label": "Đất Võ • Quảng trường",
+      "category": "khu-vuc",
+      "text": "Tối **12/12**, khoảng **900 võ sư, võ sinh** từ **38** võ đường, câu lạc bộ tụ hội ở **Quảng trường Nguyễn Tất Thành** phát động phong trào tập võ cổ truyền.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-phat-dong-phong-trao-tap-luyen-vo-co-truyen-post607676.html",
+      "published": "2026-12-13T08:41:41+07:00",
+      "ai_prompt": "Traditional Vietnamese martial arts weapons on a stage at night, no people"
+    },
+    {
+      "label": "Đầu tư • THACO",
+      "category": "tinh",
+      "text": "THACO có dự án nông nghiệp hơn **1.936 ha**, vốn **7.355 tỷ đồng** ở **Ia Púch** và trại heo công nghệ cao khoảng **2.700 tỷ** ở **Hội Sơn**, đã đạt các mốc pháp lý quan trọng.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/gia-lai-trong-chien-luoc-dau-tu-cua-nhung-tap-doan-lon-c56743467.epi",
+      "published": "2026-12-13T09:18:00+07:00",
+      "ai_prompt": "Large green farmland in the Central Highlands, aerial view, no people"
+    },
+    {
+      "label": "Dự án • Trại heo",
+      "category": "tinh",
+      "text": "Tỉnh chấp thuận **3 trại heo** của Công ty Chăn nuôi Quang Đức ở **Ia Púch, Ia Pia**, vốn hơn **973,7 tỷ đồng**. Dự kiến vận hành từ **tháng 1/2028**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-chap-thuan-chu-truong-dau-tu-3-du-an-chan-nuoi-heo-tai-ia-puch-va-ia-pia-post607627.html",
+      "published": "2026-12-12T12:12:39+07:00",
+      "ai_prompt": "Modern clean livestock farm buildings in a rural highland area, aerial view, no people"
+    },
+    {
+      "label": "Thể thao • Huy chương",
+      "category": "tinh",
+      "text": "Đại hội Thể thao toàn quốc bế mạc: Gia Lai giành **11 HCV, 14 HCB, 26 HCĐ**, xếp **19/36** đoàn, đứng **thứ 2** nhóm khu vực miền núi.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/doan-the-thao-gia-lai-dung-nhi-khu-vuc-mien-nui-tai-dai-hoi-the-thao-toan-quoc-2026-post607645.html",
+      "published": "2026-12-12T20:33:13+07:00",
+      "ai_prompt": "Gold silver and bronze medals on a table with a torch, no people"
+    },
+    {
+      "label": "Tối nay • HAGL",
+      "category": "tinh",
+      "text": "**19h15** tối nay **13/12**, **HAGL** làm khách của Công An Hà Nội trên sân Hàng Đẫy, vòng 11 V.League. HAGL đang đứng thứ **12** với **9 điểm**.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/cahn-hagl-phep-thu-ban-linh-nha-vo-dich-c56743889.epi",
+      "published": "2026-12-13T10:35:00+07:00",
+      "ai_prompt": "Football on the pitch of a floodlit stadium at night, no people"
+    },
+    {
+      "label": "Văn hóa • Người Jrai",
+      "category": "tinh",
+      "text": "Làng **Ia Gri** (xã Biển Hồ) phục dựng **lễ mừng chiến thắng** của người Jrai, nghi lễ không được duy trì từ năm **1994** đến nay, có múa khiên, cồng chiêng.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/xa-bien-ho-phuc-dung-le-mung-chien-thang-cua-nguoi-jrai-post607630.html",
+      "published": "2026-12-12T13:07:03+07:00",
+      "ai_prompt": "Traditional Jrai communal house with a ceremonial pole and gongs, no people"
+    },
+    {
+      "label": "Du lịch • Hội thi",
+      "category": "tinh",
+      "text": "Pleiku khai mạc hội thi dân ca và **nét đẹp hướng dẫn viên du lịch** chiều **12/12**: **13 đoàn** hát, **17 thí sinh** thi thuyết minh. Làng Plei Chuêt giành giải A dân ca.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-to-chuc-hoi-thi-dan-hat-dan-ca-va-net-dep-huong-dan-vien-du-lich-post607686.html",
+      "published": "2026-12-13T10:01:56+07:00",
+      "ai_prompt": "Traditional highland musical instruments on a stage, no people"
+    },
+    {
+      "label": "Nghĩa tình • Quà",
+      "category": "tinh",
+      "text": "Người nghèo ở **Phú Thiện, Chư A Thai** được trao **425 suất** gạo, nồi cơm điện và thêm **600 suất** nhu yếu phẩm, áo ấm trong ngày **12/12**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/tang-hon-1000-suat-qua-cho-ho-ngheo-xa-phu-thien-va-chu-a-thai-post607639.html",
+      "published": "2026-12-13T10:13:22+07:00",
+      "ai_prompt": "Bags of rice and gift boxes arranged on tables, no people"
+    },
+    {
+      "label": "Y tế • Hội thảo",
+      "category": "khu-vuc",
+      "text": "Hơn **500** bác sĩ, điều dưỡng dự hội thảo quốc tế về **tiêu hóa - gan mật** tại phường Quy Nhơn, có chuyên gia từ Mỹ, Hàn Quốc, Nhật Bản, Đài Loan.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/hon-500-can-bo-y-te-tham-du-hoi-thao-khoa-hoc-quoc-te-cap-nhat-ve-tieu-hoa-gan-mat-nam-2026-tai-gia-lai-c56743611.epi",
+      "published": "2026-12-13T09:42:00+07:00",
+      "ai_prompt": "Medical conference hall with a presentation screen and empty chairs, stethoscope on table, no people"
+    },
+    {
+      "label": "Học trò • STEM",
+      "category": "tinh",
+      "text": "Học sinh **Phù Mỹ** được thử kính thực tế ảo, điều khiển robot, làm **tên lửa nước** tại Ngày hội STEM 2026 ngày **12/12**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/ubnd-xa-phu-my-to-chuc-ngay-hoi-stem-2026-post607642.html",
+      "published": "2026-12-12T20:33:46+07:00",
+      "ai_prompt": "Small educational robot and water rocket on a classroom table, no people"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "type": "digest",
+  "brand": [
+    "QUY NHƠN",
+    "24H QUA"
+  ],
+  "output": "anh",
+  "date": "2026-12-07",
+  "session": "toi",
+  "region": "Quy Nhơn",
+  "province": "Gia Lai",
+  "title": "Điểm tin tối 7/12: APEC 2027 khởi động tại Quy Nhơn; 477 hộ tái định cư 5 năm chờ sổ đỏ",
+  "tiktok_title": "Tối 7/12: APEC khai mạc ở Quy Nhơn, 477 hộ chờ sổ đỏ 5 năm",
+  "cover": {
+    "title": "TỐI 7/12: APEC KHAI MẠC Ở QUY NHƠN",
+    "subtitle": "Tối Thứ Hai, 7/12/2026",
+    "teaser": "Vì sao 477 hộ chưa có sổ đỏ?"
+  },
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "outro_sub": "Nhà bạn có tin? Nhắn kênh, kênh đưa!",
+  "pin_comment": "Khu bạn có trong lịch cúp điện 9-15/12 không ạ? Xem trước để chủ động sinh hoạt nhé. Bấm LƯU bài để tiện tra cứu ạ.",
+  "caption": {
+    "tiktok": "Điểm tin tối 7/12: APEC 2027 khai mạc hội nghị đầu tiên tại Quy Nhơn, 477 hộ ở An Vinh 5 năm chờ sổ đỏ, bắt người tàng trữ nghi heroin ở Ia Pia, lịch cúp điện 9-15/12, ĐH Quy Nhơn tuyển 36 người. Nguồn: Báo Gia Lai, Báo Mới.",
+    "youtube": "Điểm tin tối 7/12: APEC 2027 khai mạc hội nghị đầu tiên tại Quy Nhơn, 477 hộ ở An Vinh 5 năm chờ sổ đỏ, bắt người tàng trữ nghi heroin ở Ia Pia, lịch cúp điện 9-15/12, ĐH Quy Nhơn tuyển 36 người. Nguồn: Báo Gia Lai, Báo Mới.",
+    "facebook": "Điểm tin tối 7/12: APEC 2027 khai mạc hội nghị đầu tiên tại Quy Nhơn, 477 hộ ở An Vinh 5 năm chờ sổ đỏ, bắt người tàng trữ nghi heroin ở Ia Pia, lịch cúp điện 9-15/12, ĐH Quy Nhơn tuyển 36 người. Nguồn: Báo Gia Lai, Báo Mới. Khu bạn có trong lịch cúp điện 9-15/12 không ạ? Xem trước để chủ động sinh hoạt nhé. Bấm LƯU bài để tiện tra cứu ạ."
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ],
+  "items": [
+    {
+      "label": "APEC • Khai mạc",
+      "category": "khu-vuc",
+      "text": "Sáng **7/12** tại **phường Quy Nhơn**, khai mạc hội nghị quốc tế về ưu tiên của Năm **APEC 2027**, gần **400 đại biểu** dự, có quan chức cấp cao từ **21 nền kinh tế**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/khai-mac-hoi-nghi-quoc-te-ve-cac-uu-tien-cua-nam-apec-viet-nam-2027-post607128.html",
+      "published": "2026-12-07T11:31:20+07:00",
+      "ai_prompt": "Large international conference hall with flags, empty chairs, no people"
+    },
+    {
+      "label": "Đặc sản • Cà phê",
+      "category": "tinh",
+      "text": "**Cà phê Gia Lai** được chọn phục vụ đại biểu tại hội nghị **ISOM APEC 2027** ở Quy Nhơn (**7-9/12**), thêm dịp giới thiệu hạt cà phê đất bazan với bạn bè quốc tế.",
+      "source_name": "Báo Mới",
+      "source": "https://baomoi.com/quang-ba-thuong-hieu-ca-phe-gia-lai-tai-isom-apec-2027-c56695884.epi",
+      "published": "2026-12-07T18:42:00+07:00",
+      "ai_prompt": "Cups of black coffee and roasted beans on a conference reception table, no people"
+    },
+    {
+      "label": "Dân sinh • Chờ sổ đỏ",
+      "category": "khu-vuc",
+      "text": "Khu tái định cư hồ Đồng Mít (**xã An Vinh**): **477 hộ** ở **5 năm** chưa có sổ đỏ. Vướng lớn nhất là tiền sử dụng đất ước **50-60 tỷ đồng**, phần lớn hộ dân khó khăn; các sở đang tìm cách gỡ.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/5-nam-tai-dinh-cu-van-chua-duoc-cap-so-do-post607116.html",
+      "published": "2026-12-07T10:38:54+07:00",
+      "ai_prompt": "Rows of houses in a resettlement village in the hills of central Vietnam, no people"
+    },
+    {
+      "label": "An ninh • Ma túy",
+      "category": "tinh",
+      "text": "Công an **xã Ia Pia** bắt **K.V.T. (SN 1971, quê Phú Thọ)**, phát hiện trong nhà rẫy hoang vắng **20 gói** tinh thể trắng, người này khai là **heroin** mua về để sử dụng.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/cong-an-xa-ia-pia-bat-doi-tuong-tang-tru-heroin-trong-nha-ray-post607156.html",
+      "published": "2026-12-07T15:13:18+07:00",
+      "ai_prompt": "Lonely small wooden hut in a coffee farm in the Central Highlands at dusk, no people",
+      "image": "ai:Lonely small wooden hut in a coffee farm in the Central Highlands at dusk, no people"
+    },
+    {
+      "label": "Cần lưu • Lịch cúp điện",
+      "category": "tinh",
+      "text": "Điện lực Gia Lai đã công bố lịch tạm ngừng cấp điện từ **9/12 đến 15/12**. Bà con xem khu vực nhà mình trên Báo Gia Lai hoặc kênh của điện lực để chủ động sinh hoạt.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/cong-ty-dien-luc-gia-lai-thong-bao-ke-hoach-tam-ngung-cung-cap-dien-tu-ngay-9-12-den-15-12-post607127.html",
+      "published": "2026-12-07T11:17:19+07:00",
+      "ai_prompt": "Electric utility poles and power lines over a Vietnamese town, no people"
+    },
+    {
+      "label": "Việc làm • ĐH Quy Nhơn",
+      "category": "khu-vuc",
+      "text": "Trường **ĐH Quy Nhơn** tuyển **36 người**: **25 giảng viên**, **11 trợ giảng**. Nộp phiếu trực tiếp đến **17 giờ ngày 4/1/2027**, không nhận qua bưu điện hay email.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/truong-dai-hoc-quy-nhon-thong-bao-tuyen-dung-vien-chuc-nam-2026-post607169.html",
+      "published": "2026-12-07T16:56:15+07:00",
+      "ai_prompt": "University campus building with trees in Vietnam, no people"
+    },
+    {
+      "label": "Cảnh giác • Lừa qua mạng",
+      "category": "tinh",
+      "text": "Công an **xã Mang Yang** dặn gần **300 học sinh**: kẻ xấu có thể dùng **AI giả hình ảnh, giọng nói**. Gặp dấu hiệu lạ thì không làm theo, giữ bằng chứng, báo người lớn hoặc công an.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gan-300-hoc-sinh-mang-yang-duoc-huong-dan-ky-nang-tu-bao-ve-tren-khong-gian-mang-post607147.html",
+      "published": "2026-12-07T14:07:43+07:00",
+      "ai_prompt": "Smartphone with a warning shield icon on a school desk, no people, no text",
+      "image": "ai:Smartphone with a warning shield icon on a school desk, no people, no text"
+    },
+    {
+      "label": "Y tế • Phòng dịch",
+      "category": "tinh",
+      "text": "Từ **7 đến 9/12**, đoàn y tế tỉnh **Ratanakiri** (Campuchia) sang Gia Lai trao đổi kinh nghiệm **phòng, chống bệnh truyền nhiễm** và tham quan cơ sở y tế.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-va-ratanakiri-tang-cuong-hop-tac-phong-chong-dich-benh-truyen-nhiem-post607146.html",
+      "published": "2026-12-07T14:31:35+07:00",
+      "ai_prompt": "Clean hospital corridor in Vietnam, no people"
+    },
+    {
+      "label": "Nông nghiệp • Đổi cây",
+      "category": "tinh",
+      "text": "Năm **2026**, Gia Lai chuyển hơn **8.361 ha** cây trồng kém hiệu quả sang cây có giá trị cao hơn, đạt **102,6%** kế hoạch.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-hon-8361-ha-cay-trong-kem-hieu-qua-duoc-chuyen-doi-vuot-ke-hoach-nam-2026-post606561.html",
+      "published": "2026-12-07T08:58:02+07:00",
+      "ai_prompt": "Green vegetable and sweet potato fields in the Central Highlands, no people"
+    },
+    {
+      "label": "Gương trẻ • Chú Sa",
+      "category": "tinh",
+      "text": "**Kpă Sa** (phường Ayun Pa) kể chuyện đời sống, ẩm thực người **Jrai** trên TikTok “Chú Sa” hơn **60.000** người theo dõi, được Trung ương Đoàn tuyên dương.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/chu-sa-lan-toa-ban-sac-jrai-tren-khong-gian-so-post607117.html",
+      "published": "2026-12-07T16:58:42+07:00",
+      "ai_prompt": "Traditional Jrai stilt house in a highland village, no people"
+    },
+    {
+      "label": "Sinh viên • Hùng biện",
+      "category": "khu-vuc",
+      "text": "Chiều **6/12**, ĐH Quy Nhơn tổ chức chung kết **Nhà hùng biện tài năng**: **4 thí sinh** tranh tài, chọn từ hơn **60 sinh viên** đăng ký.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/hoi-sinh-vien-truong-dh-quy-nhon-trao-giai-cuoc-thi-nha-hung-bien-tai-nang-post607086.html",
+      "published": "2026-12-07T03:49:53+07:00",
+      "ai_prompt": "Stage with a podium and microphone in a university hall, no people"
+    },
+    {
+      "label": "Thể thao • Cờ vua",
+      "category": "tinh",
+      "text": "Ba kỳ thủ **Mỹ Duyên, Phương Nghi, Như Ý** mang về **HCĐ** đồng đội nữ cờ ASEAN tiêu chuẩn cho Gia Lai tại **Đại hội Thể thao toàn quốc 2026**.",
+      "source_name": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/co-vua-gia-lai-gianh-huy-chuong-dong-tai-dai-hoi-the-thao-toan-quoc-nam-2026-post607085.html",
+      "published": "2026-12-06T19:31:12+07:00",
+      "ai_prompt": "Chess board with pieces and a bronze medal, no people"
+    }
+  ]
+}
