@@ -1,0 +1,155 @@
+{
+  "type": "digest",
+  "brand": [
+    "QUY NHƠN",
+    "24H QUA"
+  ],
+  "output": "anh",
+  "date": "2026-11-16",
+  "session": "toi",
+  "region": "Quy Nhơn",
+  "title": "Điểm tin tối 16/11: Duyệt dự án Thị Nại Eco Bay hơn 11.433 tỷ đồng; Lịch cúp điện từ 18 đến 24/11",
+  "cover": {
+    "title": "TỐI 16/11: DUYỆT DỰ ÁN THỊ NẠI ECO BAY",
+    "subtitle": "Tối Thứ Hai, 16/11/2026",
+    "teaser": "Hơn 11.433 tỷ ven đầm Thị Nại, lịch cúp điện 18–24/11."
+  },
+  "items": [
+    {
+      "category": "khu-vuc",
+      "label": "THỊ NẠI ECO BAY",
+      "text": "UBND tỉnh chấp thuận đầu tư **Khu nhà ở sinh thái Thị Nại Eco Bay** rộng **117,93 ha** tại **P. Quy Nhơn và Quy Nhơn Đông** với tổng vốn hơn **11.433 tỷ đồng**, gồm **793 lô thấp tầng** và chung cư **15 tầng**.",
+      "source": "https://baogialai.com.vn/chap-thuan-chu-truong-dau-tu-khu-nha-o-sinh-thai-thi-nai-ecobay-hon-11400-ty-dong-post605076.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T10:14:28+07:00",
+      "image": "input:toi1611_01.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "BẮT TRỘM TRÊN QL1",
+      "text": "Tổ tuần tra **CSGT** chốt chặn, truy đuổi trên **Quốc lộ 1** và khống chế bắt giữ **N.Đ.C. (SN 1983, trú P. Đập Đá, tỉnh Gia Lai)** khi đối tượng đang lái chiếc xe máy vừa trộm cắp trên đường tẩu thoát.",
+      "source": "https://baomoi.com/sa-luoi-tren-duong-tau-thoat-c56524547.epi",
+      "source_name": "Báo Công an Đà Nẵng",
+      "published": "2026-11-16T15:30:00+07:00",
+      "image": "input:toi1611_02.jpg",
+      "image_credit": "Báo Công an Đà Nẵng"
+    },
+    {
+      "category": "tinh",
+      "label": "SỐT XUẤT HUYẾT TĂNG",
+      "text": "Toàn tỉnh ghi nhận **11.183 ca sốt xuất huyết** (phía Đông **2.342 ca**); riêng 1 tuần vọt lên **733 ca** và **31 ổ dịch mới**, cảnh báo nguy cơ cao tại **Vân Canh, Diên Hồng, Phú Thiện, Đak Đoa**.",
+      "source": "https://baogialai.com.vn/gia-lai-ghi-nhan-gan-11200-ca-sot-xuat-huyet-post605090.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T10:43:42+07:00",
+      "image": "input:toi1611_03.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "AN TOÀN PCCC TRƯỜNG",
+      "text": "**Phòng Cảnh sát PCCC và CNCH Công an tỉnh** ra mắt mô hình **“Trường học an toàn PCCC”** tại **P. Ayun Pa**, hướng dẫn giáo viên và học sinh nội trú kỹ năng thoát nạn, xử lý cháy nổ theo phương châm 4 tại chỗ.",
+      "source": "https://baogialai.com.vn/ra-mat-mo-hinh-truong-hoc-an-toan-phong-chay-chua-chay-tai-ayun-pa-post605109.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T14:33:35+07:00",
+      "image": "input:toi1611_04.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "8.041 CĂN NHÀ Ở XH",
+      "text": "Tỉnh ban hành kế hoạch phát triển **8.041 căn nhà ở xã hội và nhà cho thuê** giai đoạn **2026–2030** (năm **2026 làm 1.941 căn**), áp dụng **“luồng xanh”** cắt giảm tối thiểu **50% thời gian** thủ tục.",
+      "source": "https://baogialai.com.vn/gia-lai-phan-dau-phat-trien-8041-can-nha-o-xa-hoi-nha-o-cho-thue-den-nam-2030-post605058.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T13:35:54+07:00",
+      "image": "input:toi1611_05.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "2 DỰ ÁN ĐIỆN 2.182 TỶ",
+      "text": "Tỉnh chấp thuận đầu tư **Nhà máy điện mặt trời nổi Bàu Cạn (35 MW, 612,9 tỷ đồng)** tại **xã Bàu Cạn, Gào** và **Nhà máy điện gió Tây Hồ – Chư Prông (49,5 MW, 1.569 tỷ đồng)**, khởi công **tháng 12/2026**.",
+      "source": "https://baogialai.com.vn/gia-lai-chap-thuan-dau-tu-2-du-an-nang-luong-tai-tao-co-tong-von-dau-tu-hon-2182-ty-dong-post605110.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T14:37:16+07:00",
+      "image": "input:toi1611_06.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "ĐỘT PHÁ VÙNG PHÙ MỸ",
+      "text": "Làm việc với **7 xã khu vực Phù Mỹ** và **15 doanh nghiệp lớn**, lãnh đạo tỉnh yêu cầu khơi thông lợi thế bứt phá; năm 2026, **xã Phù Mỹ Đông** ước đạt giá trị sản phẩm **5.787 tỷ đồng** (tăng **11,03%**).",
+      "source": "https://baogialai.com.vn/khoi-thong-tiem-nang-tao-dong-luc-tang-truong-moi-cho-khu-vuc-phu-my-post605097.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T14:07:53+07:00",
+      "image": "input:toi1611_07.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "khu-vuc",
+      "label": "GIẢI CỜ TƯỚNG Ở QN",
+      "text": "Tại Khu biệt thự **Đại Phú Gia (P. Quy Nhơn Đông)**, **62 kỳ thủ** doanh nhân toàn quốc tranh tài sôi nổi **Giải vô địch cờ tướng, cờ tướng úp doanh nhân 2026** theo thể thức cờ nhanh **7 ván** hệ Thụy Sĩ.",
+      "source": "https://baogialai.com.vn/62-ky-thu-tham-gia-giai-vo-dich-co-tuong-co-tuong-up-doanh-nhan-toan-quoc-nam-2026-post605026.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T09:35:28+07:00",
+      "image": "input:toi1611_08.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "CHỐNG LỪA ĐẢO MẠNG",
+      "text": "Công an **phường Hội Phú** phối hợp Trường Quốc tế Song ngữ **UKA Gia Lai** hướng dẫn gần **300 học sinh** nhận diện kịch bản giả mạo tài khoản, lừa đảo chiếm đoạt tài sản và bắt nạt trên không gian mạng.",
+      "source": "https://baogialai.com.vn/gan-300-hoc-sinh-truong-quoc-te-song-ngu-uka-gia-lai-huong-ung-chien-dich-khong-mot-minh-post605091.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T13:23:54+07:00",
+      "image": "input:toi1611_09.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "TRI ÂN 18 LIỆT SĨ",
+      "text": "Tại **Nghĩa trang Liệt sĩ Chư Prông**, UBND tỉnh tổ chức tổng duyệt trang trọng chương trình **Lễ viếng, truy điệu và an táng 18 hài cốt liệt sĩ** vừa được **Đội K52** quy tập tại **xã Ia Boòng**.",
+      "source": "https://baogialai.com.vn/tong-duyet-le-vieng-truy-dieu-va-an-tang-18-hai-cot-liet-si-duoc-quy-tap-tai-xa-ia-boong-post605089.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T11:21:19+07:00",
+      "image": "input:toi1611_10.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "60.000 SUẤT QUÀ TẾT",
+      "text": "Hội Chữ thập đỏ tỉnh phát động **“Tết Nhân ái” Xuân Đinh Mùi 2027**, phấn đấu trao **60.000 suất quà** (tối thiểu **700.000 đồng/suất**, tổng cộng **42 tỷ đồng**) và mở chợ Tết 0 đồng từ **22–29/1/2027**.",
+      "source": "https://baogialai.com.vn/gia-lai-phan-dau-van-dong-60000-suat-qua-tet-nhan-ai-xuan-dinh-mui-2027-post605048.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T13:36:20+07:00",
+      "image": "input:toi1611_11.jpg",
+      "image_credit": "Báo Gia Lai"
+    },
+    {
+      "category": "tinh",
+      "label": "LỊCH CÚP ĐIỆN 18–24/11",
+      "text": "**Công ty Điện lực Gia Lai** thông báo kế hoạch tạm ngừng cung cấp điện từ **18 đến 24/11/2026** tại nhiều khu vực để bảo trì, sửa chữa lưới điện; bà con lưu lại tra cứu khung giờ để chủ động sinh hoạt.",
+      "source": "https://baogialai.com.vn/cong-ty-dien-luc-gia-lai-thong-bao-ke-hoach-tam-ngung-cung-cap-dien-tu-ngay-18-den-24-11-post605082.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-11-16T10:08:34+07:00",
+      "image": "input:toi1611_12.jpg",
+      "image_credit": "Báo Gia Lai"
+    }
+  ],
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "outro_sub": "Bạn quan tâm tin nào nhất tối nay? Bình luận chia sẻ góc nhìn văn minh nhé!",
+  "pin_comment": "📌 Bà con bấm LƯU bài để tra cứu lịch tạm ngừng cấp điện từ 18 đến 24/11 và lịch Tuần lễ Tết Nhân ái Xuân Đinh Mùi (60.000 suất quà) nhé! Bà con kỳ vọng gì khi đại dự án khu đô thị sinh thái Thị Nại Eco Bay hơn 11.433 tỷ đồng tại P. Quy Nhơn và Quy Nhơn Đông chính thức được chấp thuận đầu tư?",
+  "caption": {
+    "tiktok": "Điểm tin tối 16/11: Chính thức chấp thuận chủ trương đầu tư Khu nhà ở sinh thái Thị Nại Eco Bay hơn 11.433 tỷ đồng (gần 118 ha tại P. Quy Nhơn & Quy Nhơn Đông); CSGT truy đuổi bắt đối tượng trú P. Đập Đá trộm xe máy; Cảnh báo 11.183 ca sốt xuất huyết toàn tỉnh; Luồng xanh cắt giảm 50% thủ tục làm 8.041 căn nhà ở xã hội; Duyệt 2 dự án điện mặt trời nổi & điện gió hơn 2.182 tỷ đồng; Lịch tạm ngừng cấp điện từ 18 đến 24/11... Bà con bấm LƯU bài để tiện tra cứu nhé! Nguồn: Báo Gia Lai, Báo Công an Đà Nẵng.",
+    "youtube": "Điểm tin tối 16/11 Quy Nhơn - Gia Lai: Chấp thuận đầu tư Khu nhà ở sinh thái Thị Nại Eco Bay hơn 11.433 tỷ đồng, cảnh báo gần 11.200 ca sốt xuất huyết, kế hoạch 8.041 căn nhà ở xã hội, duyệt 2 dự án năng lượng tái tạo hơn 2.182 tỷ đồng và lịch cúp điện 18–24/11. Nguồn: Báo Gia Lai.",
+    "facebook": "Điểm tin tối 16/11 Quy Nhơn - Gia Lai: UBND tỉnh chấp thuận chủ trương đầu tư Khu nhà ở sinh thái Thị Nại Eco Bay hơn 11.433 tỷ đồng (gần 118 ha tại P. Quy Nhơn và Quy Nhơn Đông); Cảnh báo dịch sốt xuất huyết tăng mạnh với 11.183 ca mắc; Áp dụng luồng xanh cắt giảm 50% thời gian thủ tục để phát triển 8.041 căn nhà ở xã hội; Chấp thuận 2 dự án năng lượng tái tạo hơn 2.182 tỷ đồng; Vận động 60.000 suất quà Tết Nhân ái 2027 và lịch tạm ngừng cấp điện từ 18 đến 24/11. Nguồn: Báo Gia Lai."
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ]
+}
