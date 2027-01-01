@@ -1,0 +1,155 @@
+{
+  "type": "digest",
+  "output": "anh",
+  "date": "2027-01-01",
+  "region": "Quy Nhơn",
+  "province": "Gia Lai",
+  "brand": ["QUY NHƠN ", "24H QUA"],
+  "chip": "",
+  "cover": {
+    "kicker": "BẢN TIN TỐI",
+    "title": "Tin tức Quy Nhơn",
+    "subtitle": "Ngày 1/1/2027",
+    "teaser": "Ngư dân **Quy Nhơn** kéo **cá cờ hơn 100 kg** khỏi hầm tàu ngày 1/1!",
+    "image": "item:1",
+    "icon": "pin"
+  },
+  "items": [
+    {
+      "category": "khu-vuc",
+      "text": "Sáng **1/1/2027**, cảng cá **Quy Nhơn** rộn ràng đón tàu **BĐ-96968-TS** cập bến với hơn **40 tấn** cá ngừ sọc dưa và con **cá cờ nặng hơn 100 kg**, mở đầu mùa biển đầu năm đầy phấn khởi.",
+      "ai_prompt": "Vietnamese fishermen unloading a large fresh catch of tuna and marlin at a busy coastal fishing port in morning sunlight",
+      "image_credit": "Trương Định / Tiền Phong",
+      "source": "https://baomoi.com/clip-ngu-dan-quy-nhon-keo-ca-co-hon-100kg-khoi-ham-tau-ngay-dau-nam-c56900226.epi",
+      "source_name": "Báo Tiền Phong",
+      "published": "2027-01-01T13:48:00+07:00",
+      "from_user": false
+    },
+    {
+      "category": "khu-vuc",
+      "text": "Tiếp xúc cử tri **phường Quy Nhơn Tây** ngày 31/12, Chủ tịch UBND tỉnh **Gia Lai** Phạm Anh Tuấn yêu cầu thanh tra, công an vào cuộc và **xử lý nghiêm** nếu cán bộ tiếp tay **sai phạm đất đai**.",
+      "ai_prompt": "local government civic hall meeting in Vietnam with officials listening to citizens, clean realistic editorial photo",
+      "image_credit": "Công Sơn / Dân trí",
+      "source": "https://dantri.com.vn/thoi-su/chu-tich-gia-lai-yeu-cau-xu-ly-nghiem-can-bo-tiep-tay-sai-pham-dat-dai-20261231184230255.htm",
+      "source_name": "Báo Dân trí",
+      "published": "2026-12-31T22:02:28+07:00",
+      "from_user": false
+    },
+    {
+      "category": "tinh",
+      "text": "**Công an tỉnh Gia Lai** phát cảnh báo nóng chiều **1/1**: kẻ gian giả danh công an gọi tích hợp **VNeID cho con**, chiếm quyền điện thoại rồi ép **vay online**, **tất toán toàn bộ tiết kiệm**.",
+      "ai_prompt": "smartphone displaying security alert shield icon on a wooden table in Vietnam, warning against phone scam, no text",
+      "image_credit": "Công an tỉnh Gia Lai",
+      "source": "https://congan.gialai.gov.vn/vi/news/antt-trong-tinh/canh-giac-mot-cuoc-goi-mat-ca-gia-tai-16984.html",
+      "source_name": "Công an tỉnh Gia Lai",
+      "published": "2027-01-01T15:35:00+07:00",
+      "from_user": false
+    },
+    {
+      "category": "tinh",
+      "text": "Công an tỉnh **Gia Lai** đang điều tra vụ tai nạn lúc 18h20 ngày 31/12 trên đường tránh **Chư Sê** giữa ô tô BKS **81A-285.xx** và bà **R.M.N.** (SN 1956) đi bộ qua đường, khiến bà N. tử vong.",
+      "ai_prompt": "dusk view of a quiet national bypass highway in Central Highlands Vietnam with streetlights and traffic safety cones",
+      "image_credit": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/tai-nan-giao-thong-tren-duong-tranh-chu-se-khien-1-nguoi-tu-vong-post610551.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2027-01-01T13:05:04+07:00",
+      "from_user": false
+    },
+    {
+      "category": "khu-vuc",
+      "text": "Sáng **1/1/2027**, **Sân bay Phù Cát** đón **185 hành khách** chuyến bay **VN1392** từ TP.HCM \"xông đất\" đầu năm, nối tiếp cột mốc năm 2026 **Gia Lai** đón **16 triệu lượt khách** (**36.100 tỷ**).",
+      "ai_prompt": "passengers arriving with flowers at a bright Vietnamese regional airport terminal celebrating New Year morning",
+      "image_credit": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-don-khach-du-lich-xong-dat-dau-nam-2027-post610532.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2027-01-01T10:20:41+07:00",
+      "from_user": false
+    },
+    {
+      "category": "tinh",
+      "text": "Bà con lưu lịch: **Gia Lai** thuộc nhóm 21 tỉnh thành chi trả gộp **2 tháng lương hưu**, trợ cấp **BHXH** (tháng 1 và 2/2027) ngay từ **thứ Hai 4/1/2027** để người dân chủ động sắm Tết Đinh Mùi.",
+      "ai_prompt": "elderly Vietnamese citizens smiling warmly at a bright public service bank counter receiving pension support",
+      "image_credit": "Hồ Tú / Đại Đoàn Kết",
+      "source": "https://baomoi.com/hon-3-5-trieu-nguoi-huong-luong-huu-duoc-nhan-gop-2-thang-ngay-sau-tet-duong-lich-c56901601.epi",
+      "source_name": "Báo Đại Đoàn Kết",
+      "published": "2027-01-01T17:42:00+07:00",
+      "from_user": false
+    },
+    {
+      "category": "khu-vuc",
+      "text": "Ngày **1/1/2027**, hàng nghìn kỹ sư, công nhân cùng hàng trăm máy móc **thi công xuyên lễ** trên đại công trường **cao tốc Quy Nhơn – Pleiku**, tăng tốc hạng mục **cầu Sông Côn** và nền đường.",
+      "ai_prompt": "large highway and bridge construction site in Vietnam with excavators, cranes and workers in safety helmets under blue sky",
+      "image_credit": "Sỹ Thắng / TTXVN",
+      "source": "https://baomoi.com/soi-dong-cong-truong-cao-toc-quy-nhon-pleiku-trong-ngay-dau-nam-moi-c56901135.epi",
+      "source_name": "VietnamPlus",
+      "published": "2027-01-01T16:34:00+07:00",
+      "from_user": false
+    },
+    {
+      "category": "khu-vuc",
+      "text": "Đêm 31/12, hàng nghìn người dân và du khách hòa nhịp trong chương trình **Countdown 2027** **\"Chung một nhịp đập\"**, kết nối trực tiếp **Quảng trường Nguyễn Tất Thành** và **Đại Đoàn Kết**.",
+      "ai_prompt": "vibrant New Year Countdown outdoor concert square at night with colorful stage lights and cheering crowd in coastal Vietnam",
+      "image_credit": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-lai-don-nam-moi-2027-day-soi-dong-voi-dem-hoi-countdown-post610512.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2027-01-01T04:53:02+07:00",
+      "from_user": false
+    },
+    {
+      "category": "tinh",
+      "text": "Ở gói thầu hơn **2.034 tỷ đồng** **Dự án Hồ chứa nước Ia Thul (Gia Lai)**, liên danh do **Công ty CP Xây dựng 47** đứng đầu bỏ thầu **1.918,35 tỷ**, tiết kiệm gần **116 tỷ đồng** so với giá gói thầu.",
+      "ai_prompt": "aerial view of a large hydroelectric reservoir and dam engineering project surrounded by green hills in Central Highlands Vietnam",
+      "image_credit": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/lien-danh-nha-thau-gia-lai-co-gia-du-thau-thap-hon-gia-goi-thau-gan-116-ty-dong-post610485.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2026-12-31T19:45:17+07:00",
+      "from_user": false
+    },
+    {
+      "category": "khu-vuc",
+      "text": "Sáng **1/1**, đông đảo người dân, du khách và chiến sĩ Biên phòng thực hiện lễ chào cờ đón **bình minh đầu năm 2027** tại **Mũi Cồng Cộc**, làng chài cổ **Nhơn Lý** (**phường Quy Nhơn Đông**).",
+      "ai_prompt": "golden sunrise over a scenic rocky coastal cape and fishing village sea in Nhon Ly Quy Nhon Vietnam, peaceful atmosphere",
+      "image_credit": "Báo Văn hóa",
+      "source": "https://baomoi.com/lang-chai-co-don-binh-minh-nam-moi-o-mui-cong-coc-c56900245.epi",
+      "source_name": "Báo Văn hóa",
+      "published": "2027-01-01T13:57:00+07:00",
+      "from_user": false
+    },
+    {
+      "category": "tinh",
+      "text": "Ngày **1/1/2027**, **Đội K52** (Bộ CHQS tỉnh **Gia Lai**) cho biết vừa quy tập thêm **3 hài cốt liệt sĩ** cùng ví da, cúc áo tại thôn Đại An (**xã Phù Mỹ Nam**), nâng lên **6 hài cốt** sau 3 ngày.",
+      "ai_prompt": "solemn Vietnamese memorial site with red flowers and incense under peaceful morning trees in Central Vietnam",
+      "image_credit": "Nguyễn Hoàng / Tri Thức & Cuộc Sống",
+      "source": "https://baomoi.com/tim-thay-3-hai-cot-liet-si-cung-nhieu-di-vat-o-gia-lai-c56900906.epi",
+      "source_name": "Tri Thức & Cuộc Sống",
+      "published": "2027-01-01T15:50:54+07:00",
+      "from_user": false
+    },
+    {
+      "category": "tinh",
+      "text": "Giá nông sản **Gia Lai** đầu năm **1/1/2027**: cà phê nhân xô giảm **600 đồng/kg** xuống còn **73.400 đồng/kg**; trong khi đó giá **hồ tiêu** tiếp tục giữ vững mức cao **134.000 đồng/kg**.",
+      "ai_prompt": "ripe coffee beans drying in sunlight alongside black peppercorn baskets in Gia Lai Central Highlands Vietnam",
+      "image_credit": "Báo Gia Lai",
+      "source": "https://baogialai.com.vn/gia-nong-san-hom-nay-1-1-ca-phe-gia-lai-giam-con-73400-dongkg-ho-tieu-dung-yen-post610527.html",
+      "source_name": "Báo Gia Lai",
+      "published": "2027-01-01T08:30:00+07:00",
+      "from_user": false
+    }
+  ],
+  "outro": "Follow để nắm bắt tin tức Quy Nhơn nhé",
+  "pin_comment": "Chúc mừng năm mới 2027 cả nhà Quy Nhơn – Gia Lai! Ngày đầu năm đi chơi Countdown hay đón bình minh ở đâu rồi? Bấm LƯU bài để nhớ lịch nhận gộp 2 tháng lương hưu ngày 4/1 và cảnh giác thủ đoạn lừa đảo VNeID mới nhé!",
+  "caption": {
+    "tiktok": "Ngư dân Quy Nhơn kéo cá cờ hơn 100 kg ngày đầu năm & lịch nhận gộp 2 tháng lương hưu tại Gia Lai! Lướt xem 12 tin nóng Quy Nhơn – Gia Lai tối 1/1/2027:\n1. Ngư dân Quy Nhơn kéo cá cờ nặng hơn 100 kg, cập bến hơn 40 tấn cá ngừ sáng 1/1/2027 (Báo Tiền Phong)\n2. Chủ tịch UBND tỉnh Gia Lai yêu cầu xử lý nghiêm nếu cán bộ tiếp tay sai phạm đất đai tại P. Quy Nhơn Tây (Báo Dân trí)\n3. Công an tỉnh Gia Lai cảnh báo nóng chiều 1/1: Giả danh công an gọi tích hợp VNeID cho con, ép vay online & tất toán tiết kiệm (Công an tỉnh Gia Lai)\n4. Điều tra vụ tai nạn giữa ô tô và người đi bộ trên đường tránh Chư Sê khiến 1 người tử vong (Báo Gia Lai)\n5. Sáng 1/1, Sân bay Phù Cát đón 185 hành khách chuyến bay VN1392 xông đất năm 2027 (Báo Gia Lai)\n6. Gia Lai chi trả gộp 2 tháng lương hưu, trợ cấp BHXH ngay từ thứ Hai 4/1/2027 (Báo Đại Đoàn Kết)\n7. Hàng nghìn kỹ sư, công nhân thi công xuyên lễ trên cao tốc Quy Nhơn – Pleiku ngày 1/1 (VietnamPlus)\n8. Sôi động đêm hội Countdown 2027 Chung một nhịp đập nối cầu Quảng trường Nguyễn Tất Thành & Đại Đoàn Kết (Báo Gia Lai)\n9. Liên danh do Công ty CP Xây dựng 47 đứng đầu bỏ thầu Dự án Hồ chứa nước Ia Thul thấp hơn gần 116 tỷ đồng (Báo Gia Lai)\n10. Lễ chào cờ đón bình minh năm mới 2027 tại Mũi Cồng Cộc, làng chài cổ Nhơn Lý (Báo Văn hóa)\n11. Đội K52 tìm thấy thêm 3 hài cốt liệt sĩ cùng di vật tại xã Phù Mỹ Nam (Tri Thức & Cuộc Sống)\n12. Giá nông sản Gia Lai 1/1/2027: Cà phê 73.400đ/kg, hồ tiêu giữ vững 134.000đ/kg (Báo Gia Lai)\n#quynhon #tinquynhon #gialai #binhdinh #tintuc #quynhon24hqua",
+    "youtube": "Ngư dân Quy Nhơn kéo cá cờ hơn 100 kg ngày đầu năm 1/1/2027! Điểm tin tối 1/1/2027 tại Quy Nhơn – Gia Lai: Tàu cá cập cảng Quy Nhơn trúng hơn 40 tấn cá; Chủ tịch Gia Lai yêu cầu xử lý nghiêm sai phạm đất đai tại P. Quy Nhơn Tây; Công an cảnh báo thủ đoạn lừa đảo VNeID ép tất toán tiết kiệm; Sân bay Phù Cát đón 185 khách xông đất; Gia Lai chi trả gộp 2 tháng lương hưu từ 4/1; cao tốc Quy Nhơn – Pleiku thi công xuyên lễ.\nNguồn: Báo Tiền Phong, Dân trí, Công an tỉnh Gia Lai, Báo Gia Lai, Đại Đoàn Kết, VietnamPlus, Báo Văn hóa, Tri Thức & Cuộc Sống.\n#quynhon #tinquynhon #gialai #binhdinh #tintuc #quynhon24hqua",
+    "facebook": "Ngư dân Quy Nhơn kéo cá cờ hơn 100 kg ngày đầu năm mới & chốt lịch Gia Lai chi trả gộp 2 tháng lương hưu từ 4/1/2027! Điểm nhanh 12 tin nóng Quy Nhơn – Gia Lai tối 1/1/2027:\n\n1. Sáng 1/1/2027, cảng cá Quy Nhơn rộn ràng đón tàu BĐ-96968-TS cập bến hơn 40 tấn cá ngừ sọc dưa và con cá cờ nặng hơn 100 kg (Nguồn: Báo Tiền Phong)\n2. Tiếp xúc cử tri P. Quy Nhơn Tây, Chủ tịch UBND tỉnh Gia Lai yêu cầu xử lý nghiêm nếu cán bộ tiếp tay sai phạm đất đai (Nguồn: Báo Dân trí)\n3. Công an tỉnh Gia Lai phát cảnh báo nóng chiều 1/1: Thủ đoạn giả danh công an gọi tích hợp VNeID cho con, ép vay online và tất toán sổ tiết kiệm (Nguồn: Công an tỉnh Gia Lai)\n4. Công an Gia Lai điều tra vụ tai nạn giao thông trên đường tránh Chư Sê khiến 1 người đi bộ tử vong (Nguồn: Báo Gia Lai)\n5. Sáng 1/1, Sân bay Phù Cát đón 185 hành khách chuyến bay VN1392 xông đất năm 2027 (Nguồn: Báo Gia Lai)\n6. Gia Lai thuộc nhóm 21 tỉnh thành chi trả gộp 2 tháng lương hưu, trợ cấp BHXH ngay từ thứ Hai 4/1/2027 (Nguồn: Báo Đại Đoàn Kết)\n7. Hàng nghìn kỹ sư, công nhân và hàng trăm máy móc thi công xuyên lễ trên cao tốc Quy Nhơn – Pleiku (Nguồn: VietnamPlus)\n8. Sôi động đêm hội Countdown 2027 \"Chung một nhịp đập\" nối cầu Quảng trường Nguyễn Tất Thành & Đại Đoàn Kết (Nguồn: Báo Gia Lai)\n9. Gói thầu hơn 2.034 tỷ đồng Dự án Hồ chứa nước Ia Thul: Liên danh do Công ty CP Xây dựng 47 đứng đầu bỏ thầu thấp hơn gần 116 tỷ đồng (Nguồn: Báo Gia Lai)\n10. Lễ chào cờ đón bình minh năm mới 2027 tại Mũi Cồng Cộc, làng chài cổ Nhơn Lý, P. Quy Nhơn Đông (Nguồn: Báo Văn hóa)\n11. Đội K52 tìm thấy thêm 3 hài cốt liệt sĩ cùng di vật tại xã Phù Mỹ Nam, nâng lên 6 hài cốt sau 3 ngày (Nguồn: Tri Thức & Cuộc Sống)\n12. Giá nông sản Gia Lai 1/1/2027: Cà phê giảm còn 73.400đ/kg, hồ tiêu giữ mức cao 134.000đ/kg (Nguồn: Báo Gia Lai)\n\nChúc mừng năm mới 2027 cả nhà Quy Nhơn – Gia Lai! Ngày đầu năm đi chơi Countdown hay đón bình minh ở đâu rồi? Bấm LƯU bài để nhớ lịch nhận gộp 2 tháng lương hưu ngày 4/1 và cảnh giác thủ đoạn lừa đảo VNeID mới nhé!\n#quynhon #tinquynhon #gialai #binhdinh #tintuc #quynhon24hqua"
+  },
+  "hashtags": [
+    "#quynhon",
+    "#tinquynhon",
+    "#gialai",
+    "#binhdinh",
+    "#tintuc",
+    "#quynhon24hqua"
+  ],
+  "needs_review": []
+}
